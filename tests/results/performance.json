@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-26T08:16:53.359Z",
+  "version": "3.2.0",
+  "config": {
+    "packages": 240,
+    "latencyMs": 25,
+    "trials": 3,
+    "concurrencies": [
+      1,
+      8,
+      40
+    ],
+    "maxRetries": 0
+  },
+  "rows": [
+    {
+      "concurrency": 1,
+      "trials": 3,
+      "wallMs": [
+        6622.36,
+        6411.8,
+        6362.89
+      ],
+      "meanWallMs": 6465.68,
+      "meanThroughput": 37.13,
+      "meanLatencyMs": 26.91,
+      "meanP95Ms": 27.67,
+      "theoreticalMs": 6000,
+      "efficiency": 92.8,
+      "requestsPerTrial": [
+        240,
+        240,
+        240
+      ],
+      "allPublished": true,
+      "speedupVs1": 1
+    },
+    {
+      "concurrency": 8,
+      "trials": 3,
+      "wallMs": [
+        857.21,
+        842.34,
+        855.86
+      ],
+      "meanWallMs": 851.8,
+      "meanThroughput": 281.77,
+      "meanLatencyMs": 28.03,
+      "meanP95Ms": 30.33,
+      "theoreticalMs": 750,
+      "efficiency": 88,
+      "requestsPerTrial": [
+        240,
+        240,
+        240
+      ],
+      "allPublished": true,
+      "speedupVs1": 7.59
+    },
+    {
+      "concurrency": 40,
+      "trials": 3,
+      "wallMs": [
+        299.31,
+        266.18,
+        252.52
+      ],
+      "meanWallMs": 272.67,
+      "meanThroughput": 884.64,
+      "meanLatencyMs": 42.06,
+      "meanP95Ms": 62,
+      "theoreticalMs": 150,
+      "efficiency": 55,
+      "requestsPerTrial": [
+        240,
+        240,
+        240
+      ],
+      "allPublished": true,
+      "speedupVs1": 23.71
+    }
+  ]
+}

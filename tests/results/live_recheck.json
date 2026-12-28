@@ -1,0 +1,340 @@
+{
+  "generatedAt": "2026-12-26T08:18:30.986Z",
+  "surveyFindings": {
+    "total": 20,
+    "absent": 20,
+    "changed": [],
+    "rows": [
+      {
+        "eco": "npm",
+        "name": "@fortawesome/pro-solid-svg-icons",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "npm",
+        "name": "@fortawesome/pro-regular-svg-icons",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "npm",
+        "name": "@fortawesome/pro-light-svg-icons",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "npm",
+        "name": "potchain-api",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "npm",
+        "name": "@sb/cli",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "npm",
+        "name": "@sb/core",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "pypi",
+        "name": "pickle",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "pypi",
+        "name": "python",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "pypi",
+        "name": "executin",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "pypi",
+        "name": "umap",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "omniauth-france_connect",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "decidim-blog_author_petition",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "decidim-initiative_status",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "quik_cv_models",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "private",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "fragments.js",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "rails-assets-jquery-debounce",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "rails-assets-jquery2",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "railsyard-markdown-content",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      },
+      {
+        "eco": "ruby",
+        "name": "code_climate_badges",
+        "state": "registry_absent",
+        "httpStatus": 404,
+        "error": null,
+        "attempts": 1,
+        "detail": {}
+      }
+    ]
+  },
+  "microsoftCase": {
+    "holder": {
+      "eco": "npm",
+      "name": "ts-plugin-file-path-support",
+      "state": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "detail": {
+        "latest": "0.0.1-security",
+        "versions": [
+          "0.0.1-security"
+        ],
+        "unpublished": false,
+        "maintainers": []
+      }
+    },
+    "scopedVariant": {
+      "eco": "npm",
+      "name": "@vscode/ts-plugin-file-path-support",
+      "state": "registry_absent",
+      "httpStatus": 404,
+      "error": null,
+      "attempts": 1,
+      "detail": {}
+    },
+    "scopeEvidence": {
+      "eco": "npm",
+      "name": "@fortawesome/fontawesome-free",
+      "state": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "detail": {
+        "latest": "7.3.1",
+        "versions": [
+          "5.1.0-4",
+          "5.1.0-5",
+          "5.1.0-6",
+          "5.1.0-7",
+          "5.1.0-8",
+          "5.1.0-9",
+          "5.1.0-10",
+          "5.1.0-11",
+          "5.1.0",
+          "5.1.1",
+          "5.2.0",
+          "5.3.0",
+          "5.3.1",
+          "5.4.0",
+          "5.4.1",
+          "5.4.2",
+          "5.5.0-1",
+          "5.5.0-2",
+          "5.5.0",
+          "5.6.0",
+          "5.6.1",
+          "5.6.2",
+          "5.6.3",
+          "5.7.0",
+          "5.7.1",
+          "5.7.2",
+          "5.8.0",
+          "5.8.1",
+          "5.8.2",
+          "5.10.0-1",
+          "5.10.0-2",
+          "5.9.0",
+          "5.10.0-3",
+          "5.10.0-4",
+          "5.10.0-5",
+          "5.10.0-6",
+          "5.10.0-7",
+          "5.10.0-8",
+          "5.10.0-9",
+          "5.10.0-10",
+          "5.10.0-11",
+          "5.10.0-12",
+          "5.10.0-13",
+          "5.10.0-14",
+          "5.10.0",
+          "5.10.1",
+          "5.10.2",
+          "5.11.0",
+          "5.11.1",
+          "5.11.2",
+          "5.12.0-1",
+          "5.12.0-2",
+          "5.12.0",
+          "5.12.1",
+          "5.13.0",
+          "5.13.1",
+          "5.14.0",
+          "5.15.0",
+          "5.15.1",
+          "5.15.2",
+          "5.15.3",
+          "5.15.4",
+          "6.0.0-beta2",
+          "6.0.0-beta3",
+          "6.0.0",
+          "6.1.0",
+          "6.1.1",
+          "6.1.2",
+          "6.2.0",
+          "6.2.1",
+          "6.3.0",
+          "6.4.0",
+          "6.4.2",
+          "6.5.0",
+          "6.5.1",
+          "6.5.2",
+          "6.6.0",
+          "6.7.0",
+          "6.7.1",
+          "6.7.2",
+          "7.0.0",
+          "7.0.1",
+          "7.1.0",
+          "7.2.0",
+          "7.3.0",
+          "7.3.1"
+        ],
+        "unpublished": false,
+        "maintainers": [
+          "devoto13",
+          "jrjohnson",
+          "robmadole",
+          "supercodepoet",
+          "fortawesome-admin",
+          "mwilkerson",
+          "jasonlundien",
+          "lordofbacon"
+        ]
+      }
+    },
+    "scopeSearch": {
+      "url": "https://registry.npmjs.org/-/v1/search?text=scope%3A%40fortawesome&size=5",
+      "httpStatus": 200,
+      "total": 69687,
+      "sampleNames": [
+        "@fortawesome/fontawesome-common-types",
+        "@fortawesome/fontawesome-svg-core",
+        "@fortawesome/free-solid-svg-icons",
+        "@fortawesome/fontawesome-free",
+        "@fortawesome/free-regular-svg-icons"
+      ],
+      "allInScope": true
+    }
+  }
+}

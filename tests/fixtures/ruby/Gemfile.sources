@@ -1,0 +1,16 @@
+source "https://rubygems.org"
+gem "public-gem", "~> 1.0"
+
+gem "conditional-gem", "~> 2.0" if ENV["CI"]
+gem "modifier-gem", "~> 3.0" unless ENV["SKIP"]
+
+source "https://gems.internal.example" do
+  gem "private-gem-block", "~> 1.0"
+  gem "private-gem-with-source", "~> 1.0", source: "https://gems.internal.example"
+end
+
+gem "private-option-gem", "~> 1.0", source: "https://gems.internal.example"
+
+gemspec
+eval_gemfile "Gemfile.local"
+gem "dynamic-#{ENV['NAME']}"

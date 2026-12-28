@@ -10,7 +10,7 @@
 <div class="terminal">
 
     <div class="header">
-        ⚡ PACO v3.1 // Dependency Hunter
+        ⚡ PACO v3.2 // Dependency Hunter
         <div class="status-indicator" id="status-indicator">IDLE</div>
     </div>
 
@@ -19,6 +19,8 @@
         <div>Ecosystem: <span id="selected-eco">NPM</span></div>
         <div>Dependencies: <span id="dep-count">0</span></div>
         <div>Findings: <span id="risk-count">0</span></div>
+        <div>Inconclusive: <span id="inconclusive-count">0</span></div>
+        <div>Published: <span id="published-count">0</span></div>
     </div>
 
     <div class="ecosystem-select">
@@ -28,6 +30,7 @@
     </div>
 
     <button id="scan-btn" class="scan-btn">▶ INITIATE SCAN</button>
+    <button id="resume-btn" class="scan-btn" style="display:none;">⟳ RESUME PENDING SCAN</button>
     <button id="save-btn" class="scan-btn">💾 SAVE SCAN RESULTS</button>
 
 

@@ -1,0 +1,13 @@
+# frozen_string_literal: true
+source "https://rubygems.org"
+
+gem "rails", "~> 7.1"
+gem "pg", ">= 1.5"
+gem "sidekiq", require: false
+gem 'rspec-rails', group: [:development, :test]
+gem "rubocop", "~> 1.60", group: :development
+gem "rack", "~> 3.0"
+gem "internal-git", git: "https://github.com/org/internal-git.git"
+gem "internal-gh", github: "org/internal-gh"
+gem "internal-path", path: "../internal-path"
+gem "bitbucket-gem", bitbucket: "org/bitbucket-gem"

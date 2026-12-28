@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "PACO",
-  "version": "3.1",
-  "description": "Find unpublished dependencies from GitHub repositories.",
+  "version": "3.2.0",
+  "description": "Detect registry-absent dependencies in GitHub repositories (npm, PyPI, RubyGems) with timeout, retry and inconclusive-state handling.",
   "permissions": ["activeTab", "scripting", "storage"],
   "host_permissions": [
     "https://github.com/*",
@@ -29,9 +29,8 @@
   "content_scripts": [
     {
       "matches": ["*://github.com/*"],
-      "js": ["content.js"],
+      "js": ["core.js", "content.js"],
       "run_at": "document_idle"
     }
   ]
 }
-

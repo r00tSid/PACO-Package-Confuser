@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixture-pyproject"
+version = "0.1.0"
+dependencies = [
+  "requests>=2.31",
+  "pydantic[email]>=2.0,<3",
+  "internal-sdk @ https://example.com/internal_sdk-1.0.0-py3-none-any.whl",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff==0.5.0"]
+docs = ["sphinx>=7"]

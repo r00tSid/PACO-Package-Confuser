@@ -1,0 +1,16 @@
+{
+  "name": "fixture-git-url",
+  "version": "1.0.0",
+  "dependencies": {
+    "git-https": "git+https://github.com/org/git-https.git",
+    "github-short": "github:org/github-short",
+    "shorthand": "org/shorthand",
+    "url-tgz": "https://example.com/url-tgz-1.0.0.tgz",
+    "path-rel": "../path-rel",
+    "path-tilde": "~/path-tilde",
+    "path-abs": "/opt/path-abs"
+  },
+  "optionalDependencies": {
+    "registry-optional": "^1.0.0"
+  }
+}

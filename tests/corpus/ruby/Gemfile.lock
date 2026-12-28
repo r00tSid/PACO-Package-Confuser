@@ -1,0 +1,116 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    active_link_to (1.0.0)
+    acts_as_tree (1.0.0)
+    airbrake (1.0.0)
+    autoprefixer-rails (1.0.0)
+    bootsnap (1.0.0)
+    capybara (1.0.0)
+    codeclimate-test-reporter (1.0.0)
+    dalli (1.0.0)
+    decent_decoration (1.0.0)
+    decent_exposure (1.0.0)
+    draper (1.0.0)
+    exception_notification (1.0.0)
+    html_tokenizer (1.0.0)
+    inky-rb (1.0.0)
+    jbuilder (1.0.0)
+    letter_opener (1.0.0)
+    local_time (1.0.0)
+    memory_profiler (1.0.0)
+    omniauth-france_connect (1.0.0)
+    omniauth-github (1.0.0)
+    omniauth-oauth2 (1.0.0)
+    phantomjs (1.0.0)
+    poltergeist (1.0.0)
+    private (1.0.0)
+    rack-canonical-host (1.0.0)
+    rails-assets-jquery-debounce (1.0.0)
+    rails-assets-jquery-ujs (1.0.0)
+    rails-assets-jquery2 (1.0.0)
+    rails-erd (1.0.0)
+    sentry-ruby (1.0.0)
+    shoulda-matchers (1.0.0)
+    webrat (1.0.0)
+    zeus (1.0.0)
+
+GIT
+  remote: https://example.invalid/repo.git
+  revision: 0000000000000000000000000000000000000000
+  specs:
+    code_climate_badges (1.0.0)
+    decidim-blog_author_petition (1.0.0)
+    decidim-decidim_awesome (1.0.0)
+    decidim-initiative_status (1.0.0)
+    decidim-term_customizer (1.0.0)
+    decidim-transparent_trash (1.0.0)
+    devise (1.0.0)
+    foundation_rails_helper (1.0.0)
+    fragments.js (1.0.0)
+    mercury-rails (1.0.0)
+    mongoid (1.0.0)
+    rack-mini-profiler (1.0.0)
+
+PATH
+  remote: vendor/gems
+  specs:
+    ckeditor (1.0.0)
+    quik_cv_models (1.0.0)
+    railsyard-markdown-content (1.0.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  ckeditor!
+  code_climate_badges!
+  decidim-blog_author_petition!
+  decidim-decidim_awesome!
+  decidim-initiative_status!
+  decidim-term_customizer!
+  decidim-transparent_trash!
+  devise!
+  foundation_rails_helper!
+  fragments.js!
+  mercury-rails!
+  mongoid!
+  quik_cv_models!
+  rack-mini-profiler!
+  railsyard-markdown-content!
+  active_link_to
+  acts_as_tree
+  airbrake
+  autoprefixer-rails
+  bootsnap
+  capybara
+  codeclimate-test-reporter
+  dalli
+  decent_decoration
+  decent_exposure
+  draper
+  exception_notification
+  html_tokenizer
+  inky-rb
+  jbuilder
+  letter_opener
+  local_time
+  memory_profiler
+  omniauth-france_connect
+  omniauth-github
+  omniauth-oauth2
+  phantomjs
+  poltergeist
+  private
+  rack-canonical-host
+  rails-assets-jquery-debounce
+  rails-assets-jquery-ujs
+  rails-assets-jquery2
+  rails-erd
+  sentry-ruby
+  shoulda-matchers
+  webrat
+  zeus
+
+BUNDLED WITH
+   2.5.0

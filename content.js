@@ -57,23 +57,21 @@ async function getPackageLinksFromRepo(repoUrl) {
             const href = link.getAttribute("href");
             if (!href || !href.includes("/blob/")) return;
 
+            // Same manifest filter as the scanner core (core.js)
+            const kind = self.PACOCore
+                ? self.PACOCore.manifestKind(href)
+                : (/package\.json$/.test(href) ? "npm"
+                    : /Gemfile(\..*)?$/.test(href) && !/\.lock$/.test(href) ? "ruby"
+                        : /requirements(\..*)?\.txt$/.test(href) ? "python" : null);
+            if (!kind) return;
+
             const rawUrl =
                 `https://github.com${href.replace("/blob/", "/raw/")}`;
 
             if (seenFiles.has(rawUrl)) return;
             seenFiles.add(rawUrl);
 
-            if (href.endsWith("package.json")) {
-                fileLinks.npm.push({ url: rawUrl });
-            }
-
-            else if (/Gemfile(\..*)?$/.test(href)) {
-                fileLinks.ruby.push({ url: rawUrl });
-            }
-
-            else if (/requirements(\..*)?\.txt$/.test(href)) {
-                fileLinks.python.push({ url: rawUrl });
-            }
+            fileLinks[kind].push({ url: rawUrl });
         });
 
     } catch (error) {

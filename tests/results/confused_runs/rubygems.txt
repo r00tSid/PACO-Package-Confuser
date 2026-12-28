@@ -1,0 +1,72 @@
+Checking: https://rubygems.org/api/v1/gems/active_link_to.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/acts_as_tree.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/airbrake.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/autoprefixer-rails.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/bootsnap.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/capybara.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/codeclimate-test-reporter.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/dalli.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/decent_decoration.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/decent_exposure.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/draper.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/exception_notification.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/html_tokenizer.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/inky-rb.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/jbuilder.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/letter_opener.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/local_time.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/memory_profiler.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/omniauth-france_connect.json : 
+404 Not Found
+Checking: https://rubygems.org/api/v1/gems/omniauth-github.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/omniauth-oauth2.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/phantomjs.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/poltergeist.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/private.json : 
+404 Not Found
+Checking: https://rubygems.org/api/v1/gems/rack-canonical-host.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/rails-assets-jquery-debounce.json : 
+404 Not Found
+Checking: https://rubygems.org/api/v1/gems/rails-assets-jquery-ujs.json : 
+404 Not Found
+Checking: https://rubygems.org/api/v1/gems/rails-assets-jquery2.json : 
+404 Not Found
+Checking: https://rubygems.org/api/v1/gems/rails-erd.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/sentry-ruby.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/shoulda-matchers.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/webrat.json : 
+200 OK
+Checking: https://rubygems.org/api/v1/gems/zeus.json : 
+200 OK
+Issues found, the following packages are not available in public package repositories:
+ [!] omniauth-france_connect
+ [!] private
+ [!] rails-assets-jquery-debounce
+ [!] rails-assets-jquery-ujs
+ [!] rails-assets-jquery2

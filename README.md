@@ -2,7 +2,7 @@
   <img src="./icons/icon128.png" alt="PACO Logo" width="150" height="150" />
 </p>
 
-<h1 align="center">⚡ PACO v3.1 – Dependency Hunter</h1>
+<h1 align="center">⚡ PACO v3.2 – Dependency Hunter</h1>
 
 <p align="center">
 🛡️ Advanced Chrome Extension to detect unpublished, removed, or suspicious dependencies across GitHub repositories.
@@ -101,6 +101,42 @@ It scans public GitHub repositories and validates dependencies directly against 
 
 ---
 
+# 🆕 What’s New in v3.2
+
+v3.2 aligns the released extension with the state model described in the PACO paper
+(release v3.2.0; the March 2026 field survey remains the archived v3.1 run).
+
+## 🛡️ Robust registry client
+
+- Explicit **10 s request timeout** per lookup (`AbortController`)
+- **Retries** (2 retries, exponential backoff 500 ms → 1 s) on timeout, network errors and HTTP 408/425/429/500/502/503/504
+- Honours **`Retry-After`** (delta-seconds or HTTP-date, capped at 30 s)
+- Explicit **`INCONCLUSIVE`** state when retries are exhausted or a 200 response body is malformed (e.g. unparseable JSON) — a failed request is never counted as registry absence
+- **Error log** in the JSON export (inconclusive entries, retried lookups, parse errors)
+
+## 💾 Persistent scan state
+
+- The scan job (queue, progress, results, options) is checkpointed in `chrome.storage.local` after every batch
+- An interrupted scan (service-worker restart, browser reopen) shows a **Resume** button in the popup and is recovered automatically on startup
+
+## 📦 Broader manifest coverage
+
+- `package.json`: `dependencies`, `devDependencies`, `optionalDependencies`, `peerDependencies`; `npm:` aliases resolved to the target package; `file:`, `link:`, `workspace:`, git and URL specifiers classified as non-registry declarations (not queried)
+- `requirements*.txt`: PEP 508 names with extras, version specifiers, environment markers, line continuations; direct references (`name @ url`), VCS/editable/local paths classified as non-registry; `--extra-index-url` and related options recorded as context hints
+- `pyproject.toml`: PEP 621 `[project] dependencies` and optional dependency groups; Poetry dependency tables (including `git`/`path`/`url` sources)
+- `Pipfile`: `[packages]` and `[dev-packages]`
+- `Gemfile` (excluding `Gemfile.lock`): `gem` declarations with `git:`/`github:`/`path:` detection, per-source blocks, groups and conditional declarations recorded as context hints
+
+## 🧭 Context hints and triage
+
+- For scoped npm names that are registry-absent, PACO performs one scope-search hint check (does any public package exist under the scope?) and reports `scope_owned`, `scope_unclaimed` or `scope_unknown` along with a preliminary `triage` label (`owned_scope`, `candidate`, `scope_unknown`). This is a context hint, not a security verdict.
+
+## 🧪 Reproducible test suite
+
+`tests/` contains Node.js scripts and fixtures for parser evaluation, a labelled benchmark against a scripted mock registry, system tests, performance runs and live smoke checks.
+
+---
+
 # 🆕 What’s New in v3.1
 
 PACO has evolved significantly from its initial release.
@@ -194,8 +230,8 @@ Ecosystem detection is now **context-aware and URL-driven**.
 | Ecosystem | Files Scanned | Registry |
 |-----------|--------------|----------|
 | **Node.js** | `package.json` | registry.npmjs.org |
-| **Ruby** | `Gemfile` | rubygems.org |
-| **Python** | `requirements.txt` | pypi.org |
+| **Ruby** | `Gemfile` (not `Gemfile.lock`) | rubygems.org |
+| **Python** | `requirements*.txt`, `pyproject.toml`, `Pipfile` | pypi.org |
 
 > More ecosystems coming soon: **Go Modules, Cargo, NuGet, Maven**
 
@@ -208,9 +244,9 @@ Detects repository context and extracts dependency files.
 
 ### 2️⃣ Dependency Extraction
 
-- JSON parsing (NPM)
-- Regex-based gem parsing (Ruby)
-- Line-based parsing (Python)
+- JSON + TOML parsing (NPM, Python `pyproject.toml`/`Pipfile`)
+- Line-based PEP 508 subset parser (Python requirements)
+- Block-aware `gem` parser (Ruby)
 
 ### 3️⃣ Registry Validation
 
@@ -219,12 +255,14 @@ Queries official registries to detect:
 - ✅ Published
 - ❌ Not Found
 - 🔴 Unpublished
+- ⚠️ Inconclusive (timeout / retry budget exhausted / malformed response)
 
 ### 4️⃣ Smart Filtering
 
 - Deduplicates dependencies
-- Handles concurrency efficiently
-- Provides clean output
+- Handles concurrency efficiently (cap 40 lookups)
+- Checkpoints job state in `chrome.storage.local` for recovery
+- Provides clean JSON export including `counts`, `contextHints` and `errorLog`
 
 ---
 
@@ -263,13 +301,15 @@ Queries official registries to detect:
 
 ```
 paco/
-├── background.js      # Handles fetch requests and queues
-├── content.js         # Scans GitHub pages for package links
+├── background.js      # Service worker: manifest fetch, job execution, persistence
+├── core.js            # Shared parsers, registry client, ScanJob (browser + Node)
+├── content.js         # Scans GitHub pages for manifest links
 ├── manifest.json      # Chrome extension config (Manifest V3)
 ├── popup.html         # Extension popup UI
 ├── popup.js           # Popup logic and messaging
-├── style.css          # UI styling
+├── styles.css         # UI styling
 ├── icons/             # Icon assets (128x128, etc.)
+└── tests/             # Node.js test suite, fixtures and measured results
 ```
 
 ---

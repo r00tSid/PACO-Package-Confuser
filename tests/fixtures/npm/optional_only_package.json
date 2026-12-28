@@ -1,0 +1,12 @@
+{
+  "description": "Sections with non-object values are ignored; unknown sections are not dependencies.",
+  "dependencies": ["not", "an", "object"],
+  "devDependencies": null,
+  "peerDependencies": {
+    "peer-a": "1.x"
+  },
+  "bundledDependencies": ["ignored-bundled"],
+  "scripts": {
+    "test": "echo \"ignored\""
+  }
+}

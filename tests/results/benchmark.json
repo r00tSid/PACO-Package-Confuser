@@ -1,0 +1,760 @@
+{
+  "generatedAt": "2026-12-26T08:40:03.152Z",
+  "config": {
+    "timeoutMs": 10000,
+    "maxRetries": 2,
+    "backoffMs": 500,
+    "concurrency": 40,
+    "batchSize": 80
+  },
+  "dataset": {
+    "manifests": 18,
+    "declarations": 152,
+    "registryLookups": 120,
+    "labels": {
+      "published": 62,
+      "registry_absent": 30,
+      "removed": 6,
+      "inconclusive": 24,
+      "non_registry": 30
+    },
+    "byEcosystem": {
+      "npm": 56,
+      "pypi": 48,
+      "ruby": 48
+    }
+  },
+  "engine": {
+    "elapsedMs": 63521,
+    "batches": 2,
+    "requests": 184,
+    "searchRequests": 5,
+    "outcomes": 120,
+    "outcomesWithAttemptsGt1": 46,
+    "outcomesUsingRetryAfter": 15,
+    "totalAttempts": 184,
+    "counts": {
+      "manifests": 18,
+      "declarations": 152,
+      "lookups": 120,
+      "scanned": 120,
+      "published": 60,
+      "absent": 30,
+      "removed": 6,
+      "inconclusive": 24,
+      "nonRegistry": 30,
+      "parseErrors": 0
+    },
+    "errorLogEntries": 24,
+    "nonRegistryExtracted": 30,
+    "parseErrors": 0
+  },
+  "variants": {
+    "A": {
+      "name": "v3.1 legacy parser + legacy client",
+      "binaryAbsence": {
+        "tp": 16,
+        "fp": 22,
+        "tn": 100,
+        "fn": 14,
+        "precision": 0.42105263157894735,
+        "recall": 0.5333333333333333,
+        "f1": 0.47058823529411764,
+        "specificity": 0.819672131147541,
+        "fpr": 0.18032786885245902,
+        "fnr": 0.4666666666666667,
+        "accuracy": 0.7631578947368421,
+        "precisionCI": [
+          0.27852501157758713,
+          0.5780765465632945
+        ],
+        "recallCI": [
+          0.36142299619873297,
+          0.6976761109230025
+        ],
+        "f1CI": [
+          0.31578947368421056,
+          0.605263157894737
+        ],
+        "specificityCI": [
+          0.7420367275186709,
+          0.8777907977735996
+        ],
+        "fprCI": [
+          0.1222092022264004,
+          0.2579632724813291
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            43,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            16,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0,
+            0
+          ]
+        ],
+        "accuracy": 0.42105263157894735,
+        "macroF1": 0.41577322725098914,
+        "inconclusiveRecall": 0,
+        "inconclusiveHit": 0,
+        "inconclusiveTotal": 24,
+        "nonRegistryAccuracy": 0,
+        "nonRegistryHit": 0,
+        "nonRegTotal": 30
+      },
+      "extraction": {
+        "tp": 93,
+        "fp": 20,
+        "fn": 29,
+        "precision": 0.8230088495575221,
+        "recall": 0.7622950819672131,
+        "f1": 0.7914893617021276
+      },
+      "nonRegistryExcluded": 0.3333333333333333
+    },
+    "B": {
+      "name": "v3.2 parsers + legacy client",
+      "binaryAbsence": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 122,
+        "fn": 9,
+        "precision": 1,
+        "recall": 0.7,
+        "f1": 0.8235294117647058,
+        "specificity": 1,
+        "fpr": 0,
+        "fnr": 0.3,
+        "accuracy": 0.9407894736842105,
+        "precisionCI": [
+          0.8453609810751531,
+          1
+        ],
+        "recallCI": [
+          0.5212421254128504,
+          0.8333525173175619
+        ],
+        "f1CI": [
+          0.6976744186046512,
+          0.9259259259259259
+        ],
+        "specificityCI": [
+          0.969473821610987,
+          1
+        ],
+        "fprCI": [
+          0,
+          0.030526178389012868
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            17,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "accuracy": 0.7368421052631579,
+        "macroF1": 0.7042705430443624,
+        "inconclusiveRecall": 0,
+        "inconclusiveHit": 0,
+        "inconclusiveTotal": 24,
+        "nonRegistryAccuracy": 1,
+        "nonRegistryHit": 30,
+        "nonRegTotal": 30
+      },
+      "extraction": {
+        "tp": 122,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "C": {
+      "name": "v3.2 full engine",
+      "binaryAbsence": {
+        "tp": 30,
+        "fp": 0,
+        "tn": 122,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "specificity": 1,
+        "fpr": 0,
+        "fnr": 0,
+        "accuracy": 1,
+        "precisionCI": [
+          0.8864866068260312,
+          0.9999999999999999
+        ],
+        "recallCI": [
+          0.8864866068260312,
+          0.9999999999999999
+        ],
+        "f1CI": [
+          1,
+          1
+        ],
+        "specificityCI": [
+          0.969473821610987,
+          1
+        ],
+        "fprCI": [
+          0,
+          0.030526178389012868
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            62,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "accuracy": 1,
+        "macroF1": 1,
+        "inconclusiveRecall": 1,
+        "inconclusiveHit": 24,
+        "inconclusiveTotal": 24,
+        "nonRegistryAccuracy": 1,
+        "nonRegistryHit": 30,
+        "nonRegTotal": 30
+      }
+    }
+  },
+  "perEcosystem": {
+    "npm": {
+      "binaryAbsence": {
+        "tp": 10,
+        "fp": 0,
+        "tn": 46,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "specificity": 1,
+        "fpr": 0,
+        "fnr": 0,
+        "accuracy": 1,
+        "precisionCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "recallCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "f1CI": [
+          1,
+          1
+        ],
+        "specificityCI": [
+          0.9229264369144198,
+          1
+        ],
+        "fprCI": [
+          0,
+          0.07707356308558039
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "accuracy": 1,
+        "macroF1": 1,
+        "inconclusiveRecall": 1,
+        "inconclusiveHit": 8,
+        "inconclusiveTotal": 8,
+        "nonRegistryAccuracy": 1,
+        "nonRegistryHit": 10,
+        "nonRegTotal": 10
+      }
+    },
+    "pypi": {
+      "binaryAbsence": {
+        "tp": 10,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "specificity": 1,
+        "fpr": 0,
+        "fnr": 0,
+        "accuracy": 1,
+        "precisionCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "recallCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "f1CI": [
+          1,
+          1
+        ],
+        "specificityCI": [
+          0.908190131774416,
+          0.9999999999999999
+        ],
+        "fprCI": [
+          0,
+          0.09180986822558396
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "accuracy": 1,
+        "macroF1": 0.8,
+        "inconclusiveRecall": 1,
+        "inconclusiveHit": 8,
+        "inconclusiveTotal": 8,
+        "nonRegistryAccuracy": 1,
+        "nonRegistryHit": 10,
+        "nonRegTotal": 10
+      }
+    },
+    "ruby": {
+      "binaryAbsence": {
+        "tp": 10,
+        "fp": 0,
+        "tn": 38,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "specificity": 1,
+        "fpr": 0,
+        "fnr": 0,
+        "accuracy": 1,
+        "precisionCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "recallCI": [
+          0.7224672001371107,
+          0.9999999999999999
+        ],
+        "f1CI": [
+          1,
+          1
+        ],
+        "specificityCI": [
+          0.908190131774416,
+          0.9999999999999999
+        ],
+        "fprCI": [
+          0,
+          0.09180986822558396
+        ]
+      },
+      "fiveClass": {
+        "labels": [
+          "published",
+          "registry_absent",
+          "removed",
+          "inconclusive",
+          "non_registry"
+        ],
+        "confusion": [
+          [
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "accuracy": 1,
+        "macroF1": 0.8,
+        "inconclusiveRecall": 1,
+        "inconclusiveHit": 8,
+        "inconclusiveTotal": 8,
+        "nonRegistryAccuracy": 1,
+        "nonRegistryHit": 10,
+        "nonRegTotal": 10
+      }
+    }
+  },
+  "context": {
+    "triage": {
+      "total": 10,
+      "passed": 10,
+      "checks": [
+        {
+          "name": "@paco-owned/abs-01",
+          "expected": "owned_scope",
+          "predicted": "owned_scope",
+          "pass": true,
+          "expectedHints": [
+            "scope_owned"
+          ],
+          "actualHints": [
+            "scope_owned"
+          ]
+        },
+        {
+          "name": "@paco-owned/abs-02",
+          "expected": "owned_scope",
+          "predicted": "owned_scope",
+          "pass": true,
+          "expectedHints": [
+            "scope_owned"
+          ],
+          "actualHints": [
+            "scope_owned"
+          ]
+        },
+        {
+          "name": "@paco-owned/abs-03",
+          "expected": "owned_scope",
+          "predicted": "owned_scope",
+          "pass": true,
+          "expectedHints": [
+            "scope_owned"
+          ],
+          "actualHints": [
+            "scope_owned"
+          ]
+        },
+        {
+          "name": "@paco-owned/abs-04",
+          "expected": "owned_scope",
+          "predicted": "owned_scope",
+          "pass": true,
+          "expectedHints": [
+            "scope_owned"
+          ],
+          "actualHints": [
+            "scope_owned"
+          ]
+        },
+        {
+          "name": "@paco-unclaimed/abs-01",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [
+            "scope_unclaimed"
+          ],
+          "actualHints": [
+            "scope_unclaimed"
+          ]
+        },
+        {
+          "name": "paco-bench-npm-abs-01",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [],
+          "actualHints": []
+        },
+        {
+          "name": "paco-bench-npm-abs-02",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [],
+          "actualHints": []
+        },
+        {
+          "name": "paco-bench-npm-abs-03",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [],
+          "actualHints": []
+        },
+        {
+          "name": "paco-bench-npm-abs-04",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [],
+          "actualHints": []
+        },
+        {
+          "name": "paco-bench-npm-abs-05",
+          "expected": "candidate",
+          "predicted": "candidate",
+          "pass": true,
+          "expectedHints": [],
+          "actualHints": []
+        }
+      ]
+    },
+    "hints": {
+      "total": 6,
+      "passed": 6,
+      "checks": [
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-pub-01",
+          "hint": "conditional_declaration",
+          "pass": true
+        },
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-pub-02",
+          "hint": "private_source_block",
+          "pass": true
+        },
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-abs-01",
+          "hint": "private_source_block",
+          "pass": true
+        },
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-abs-02",
+          "hint": "private_source_block",
+          "pass": true
+        },
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-abs-03",
+          "hint": "private_source_block",
+          "pass": true
+        },
+        {
+          "eco": "ruby",
+          "name": "paco-bench-ruby-abs-04",
+          "hint": "private_source_block",
+          "pass": true
+        }
+      ]
+    }
+  }
+}

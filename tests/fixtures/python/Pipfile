@@ -1,0 +1,13 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+requests = "*"
+django = ">=4.2"
+private-git = { git = "https://github.com/org/private-git.git" }
+local-file = { path = "./local-file" }
+
+[dev-packages]
+pytest = ">=8.0"

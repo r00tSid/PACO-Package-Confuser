@@ -1,0 +1,15 @@
+# Runtime dependencies
+requests[security]>=2.31.0,<3  # inline comment
+Django~=4.2
+Flask==3.0.0 ; python_version >= "3.8"
+--extra-index-url https://pypi.internal.example/simple
+-r base-requirements.txt
+direct-wheel @ https://example.com/files/direct_wheel-1.0.0-py3-none-any.whl
+git+https://github.com/org/private-tool.git#egg=private-tool
+https://example.com/files/archived-1.2.0.tar.gz
+-e ./editable-local
+./wheels/local-wheel-0.1.0-py3-none-any.whl
+local-archive-1.0.0.tar.gz
+name.with_sep>=1.0
+continued-pkg>=1.0, \
+    <2.0

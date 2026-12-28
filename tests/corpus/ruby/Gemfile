@@ -1,0 +1,50 @@
+source "https://rubygems.org"
+
+gem "ckeditor",             :path => 'vendor/gems/ckeditor'
+gem "code_climate_badges", git: 'https://github.com/AgileVentures/codeclimate_badges'
+gem "decidim-blog_author_petition", git: "https://github.com/OpenSourcePolitics/decidim-module-blog_author_petition.git", branch: "main"
+gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome.git", tag: "v0.9.2"
+gem "decidim-initiative_status", git: "https://github.com/OpenSourcePolitics/decidim-module-initiative_status.git", branch: "main"
+gem "decidim-term_customizer", git: "https://github.com/OpenSourcePolitics/decidim-module-term_customizer.git", branch: "fix/email_with_precompile"
+gem "decidim-transparent_trash", git: "https://github.com/OpenSourcePolitics/decidim-module-transparent_trash.git", branch: "master"
+gem "devise", '>= 1.4.2', :git => "git://github.com/plataformatec/devise.git"
+gem "foundation_rails_helper", git: "https://github.com/sgruhier/foundation_rails_helper.git"
+gem "fragments.js", git: "https://github.com/fs/fragments.js.git"
+gem "mercury-rails", git: 'https://github.com/jejacks0n/mercury.git'
+gem "mongoid", :git => "git://github.com/mongoid/mongoid.git", :branch => '2.1.0-stable'
+gem "quik_cv_models", :path => 'vendor/gems/quik_cv_models-0.1.1'
+gem "rack-mini-profiler", require: false, git: "https://github.com/MiniProfiler/rack-mini-profiler.git"
+gem "railsyard-markdown-content", :path => 'vendor/gems/railsyard-markdown-content'
+gem "active_link_to"
+gem "acts_as_tree"
+gem "airbrake"
+gem "autoprefixer-rails"
+gem "bootsnap", "~> 1.4"
+gem "capybara"
+gem "codeclimate-test-reporter", require: false
+gem "dalli"
+gem "decent_decoration"
+gem "decent_exposure"
+gem "draper"
+gem "exception_notification"
+gem "html_tokenizer", "~> 0.0.8"
+gem "inky-rb", require: "inky"
+gem "jbuilder"
+gem "letter_opener"
+gem "local_time", '~> 1.0.3'
+gem "memory_profiler"
+gem "omniauth-france_connect"
+gem "omniauth-github", '~> 1.1.2'
+gem "omniauth-oauth2", '~> 1.3.1'
+gem "phantomjs", require: 'phantomjs/poltergeist'
+gem "poltergeist"
+gem "private", "1.0.0"
+gem "rack-canonical-host"
+gem "rails-assets-jquery-debounce"
+gem "rails-assets-jquery-ujs"
+gem "rails-assets-jquery2"
+gem "rails-erd"
+gem "sentry-ruby"
+gem "shoulda-matchers"
+gem "webrat", '0.7.3'
+gem "zeus"

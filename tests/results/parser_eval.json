@@ -1,0 +1,1439 @@
+{
+  "generatedAt": "2026-12-26T08:15:34.672Z",
+  "version": "3.2.0",
+  "fixtures": 12,
+  "declaredItems": 66,
+  "expectedRegistryDeclarations": 40,
+  "expectedNonRegistryDeclarations": 26,
+  "v32": {
+    "perFixture": [
+      {
+        "file": "npm/basic_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 4,
+        "nonRegistryTotal": 4,
+        "fixtureHints": {
+          "passed": 1,
+          "total": 1
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "express",
+            "@scope/alpha",
+            "@scope/beta",
+            "jest",
+            "eslint-plugin-fixture",
+            "fsevents",
+            "react"
+          ],
+          "nonRegistry": [
+            {
+              "name": "local-file",
+              "hint": "file_source",
+              "declaredName": "local-file"
+            },
+            {
+              "name": "workspace-lib",
+              "hint": "workspace_source",
+              "declaredName": "workspace-lib"
+            },
+            {
+              "name": "link-lib",
+              "hint": "link_source",
+              "declaredName": "link-lib"
+            },
+            {
+              "name": "portal-lib",
+              "hint": "portal_source",
+              "declaredName": "portal-lib"
+            }
+          ],
+          "hints": [
+            "npm_alias"
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "file": "npm/git_url_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 7,
+        "nonRegistryTotal": 7,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "registry-optional"
+          ],
+          "nonRegistry": [
+            {
+              "name": "git-https",
+              "hint": "git_source",
+              "declaredName": "git-https"
+            },
+            {
+              "name": "github-short",
+              "hint": "git_source",
+              "declaredName": "github-short"
+            },
+            {
+              "name": "shorthand",
+              "hint": "git_source",
+              "declaredName": "shorthand"
+            },
+            {
+              "name": "url-tgz",
+              "hint": "url_source",
+              "declaredName": "url-tgz"
+            },
+            {
+              "name": "path-rel",
+              "hint": "path_source",
+              "declaredName": "path-rel"
+            },
+            {
+              "name": "path-tilde",
+              "hint": "path_source",
+              "declaredName": "path-tilde"
+            },
+            {
+              "name": "path-abs",
+              "hint": "path_source",
+              "declaredName": "path-abs"
+            }
+          ],
+          "hints": [],
+          "warnings": []
+        }
+      },
+      {
+        "file": "npm/optional_only_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 0,
+        "nonRegistryTotal": 0,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "peer-a"
+          ],
+          "nonRegistry": [],
+          "hints": [],
+          "warnings": []
+        }
+      },
+      {
+        "file": "npm/malformed_package.json",
+        "format": "npm",
+        "malformed": true,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 0,
+        "nonRegistryTotal": 0,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": true,
+        "actual": {
+          "ok": false,
+          "error": "json_parse_error",
+          "registry": [],
+          "nonRegistry": [],
+          "hints": [],
+          "warnings": [
+            "json_parse_error"
+          ]
+        }
+      },
+      {
+        "file": "python/requirements.txt",
+        "format": "python-requirements",
+        "malformed": false,
+        "registry": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 6,
+        "nonRegistryTotal": 6,
+        "fixtureHints": {
+          "passed": 2,
+          "total": 2
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "requests",
+            "django",
+            "flask",
+            "name-with-sep",
+            "continued-pkg"
+          ],
+          "nonRegistry": [
+            {
+              "name": "direct-wheel",
+              "hint": "direct_url",
+              "declaredName": "direct-wheel"
+            },
+            {
+              "name": "private-tool",
+              "hint": "vcs_or_url_source",
+              "declaredName": "private-tool"
+            },
+            {
+              "name": "archived-1.2.0.tar.gz",
+              "hint": "vcs_or_url_source",
+              "declaredName": "(url)"
+            },
+            {
+              "name": "editable-local",
+              "hint": "editable_source",
+              "declaredName": "editable-local"
+            },
+            {
+              "name": "local-wheel-0.1.0-py3-none-any.whl",
+              "hint": "local_path",
+              "declaredName": "local-wheel-0.1.0-py3-none-any.whl"
+            },
+            {
+              "name": "local-archive-1.0.0.tar.gz",
+              "hint": "local_path",
+              "declaredName": "local-archive-1.0.0.tar.gz"
+            }
+          ],
+          "hints": [
+            "extra_index_configured",
+            "recursive_include"
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "file": "python/requirements-dev.txt",
+        "format": "python-requirements",
+        "malformed": false,
+        "registry": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 0,
+        "nonRegistryTotal": 0,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "pytest",
+            "pytest-cov",
+            "mypy",
+            "pre-commit"
+          ],
+          "nonRegistry": [],
+          "hints": [],
+          "warnings": []
+        }
+      },
+      {
+        "file": "python/pyproject_pep621.toml",
+        "format": "python-pyproject",
+        "malformed": false,
+        "registry": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 1,
+        "nonRegistryTotal": 1,
+        "fixtureHints": {
+          "passed": 1,
+          "total": 1
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "requests",
+            "pydantic",
+            "pytest",
+            "ruff",
+            "sphinx"
+          ],
+          "nonRegistry": [
+            {
+              "name": "internal-sdk",
+              "hint": "direct_url",
+              "declaredName": "internal-sdk"
+            }
+          ],
+          "hints": [
+            "build_system_requires"
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "file": "python/pyproject_poetry.toml",
+        "format": "python-pyproject",
+        "malformed": false,
+        "registry": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 2,
+        "nonRegistryTotal": 2,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "httpx",
+            "factory-boy"
+          ],
+          "nonRegistry": [
+            {
+              "name": "private-git",
+              "hint": "git_source",
+              "declaredName": "private-git"
+            },
+            {
+              "name": "local-poetry",
+              "hint": "path_source",
+              "declaredName": "local-poetry"
+            }
+          ],
+          "hints": [],
+          "warnings": []
+        }
+      },
+      {
+        "file": "python/Pipfile",
+        "format": "python-pipfile",
+        "malformed": false,
+        "registry": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 2,
+        "nonRegistryTotal": 2,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "requests",
+            "django",
+            "pytest"
+          ],
+          "nonRegistry": [
+            {
+              "name": "private-git",
+              "hint": "git_source",
+              "declaredName": "private-git"
+            },
+            {
+              "name": "local-file",
+              "hint": "path_source",
+              "declaredName": "local-file"
+            }
+          ],
+          "hints": [],
+          "warnings": []
+        }
+      },
+      {
+        "file": "python/malformed_pyproject.toml",
+        "format": "python-pyproject",
+        "malformed": true,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 0,
+        "nonRegistryTotal": 0,
+        "fixtureHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": true,
+        "actual": {
+          "ok": false,
+          "error": "unterminated_toml_statement",
+          "registry": [],
+          "nonRegistry": [],
+          "hints": [],
+          "warnings": [
+            "unterminated_toml_statement",
+            "unparsed_requirement: \"unterminated>=1."
+          ]
+        }
+      },
+      {
+        "file": "ruby/Gemfile.main",
+        "format": "ruby",
+        "malformed": false,
+        "registry": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 4,
+        "nonRegistryTotal": 4,
+        "fixtureHints": {
+          "passed": 2,
+          "total": 2
+        },
+        "declarationHints": {
+          "passed": 0,
+          "total": 0
+        },
+        "warnings": {
+          "passed": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "rails",
+            "pg",
+            "sidekiq",
+            "rspec-rails",
+            "rubocop",
+            "rack"
+          ],
+          "nonRegistry": [
+            {
+              "name": "internal-git",
+              "hint": "git_source",
+              "declaredName": "internal-git"
+            },
+            {
+              "name": "internal-gh",
+              "hint": "git_source",
+              "declaredName": "internal-gh"
+            },
+            {
+              "name": "internal-path",
+              "hint": "path_source",
+              "declaredName": "internal-path"
+            },
+            {
+              "name": "bitbucket-gem",
+              "hint": "git_source",
+              "declaredName": "bitbucket-gem"
+            }
+          ],
+          "hints": [
+            "git_source",
+            "path_source"
+          ],
+          "warnings": []
+        }
+      },
+      {
+        "file": "ruby/Gemfile.sources",
+        "format": "ruby",
+        "malformed": false,
+        "registry": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryHintCorrect": 0,
+        "nonRegistryTotal": 0,
+        "fixtureHints": {
+          "passed": 6,
+          "total": 6
+        },
+        "declarationHints": {
+          "passed": 6,
+          "total": 6
+        },
+        "warnings": {
+          "passed": 1,
+          "total": 1
+        },
+        "malformedHandled": null,
+        "actual": {
+          "ok": true,
+          "error": null,
+          "registry": [
+            "public-gem",
+            "conditional-gem",
+            "modifier-gem",
+            "private-gem-block",
+            "private-gem-with-source",
+            "private-option-gem"
+          ],
+          "nonRegistry": [],
+          "hints": [
+            "conditional_declaration",
+            "private_source_block",
+            "private_source_option",
+            "gemspec_directive",
+            "recursive_include",
+            "dynamic_gem_name"
+          ],
+          "warnings": [
+            "dynamic_gem_name"
+          ]
+        }
+      }
+    ],
+    "perFormat": {
+      "npm": {
+        "fixtures": 4,
+        "registry": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "malformedTotal": 1,
+        "malformedHandled": 1
+      },
+      "python-requirements": {
+        "fixtures": 2,
+        "registry": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      },
+      "python-pyproject": {
+        "fixtures": 3,
+        "registry": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "malformedTotal": 1,
+        "malformedHandled": 1
+      },
+      "python-pipfile": {
+        "fixtures": 1,
+        "registry": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      },
+      "ruby": {
+        "fixtures": 2,
+        "registry": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistry": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      }
+    },
+    "total": {
+      "fixtures": 12,
+      "registry": {
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "nonRegistry": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    }
+  },
+  "legacy": {
+    "perFixture": [
+      {
+        "file": "npm/basic_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 3,
+          "precision": 0.4444444444444444,
+          "recall": 0.5714285714285714,
+          "f1": 0.5
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4,
+          "total": 4
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "express",
+          "@scope/alpha",
+          "alias-pkg",
+          "local-file",
+          "workspace-lib",
+          "link-lib",
+          "portal-lib",
+          "jest",
+          "eslint-plugin-fixture"
+        ]
+      },
+      {
+        "file": "npm/git_url_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "total": 7
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "git-https",
+          "github-short",
+          "shorthand",
+          "url-tgz",
+          "path-rel",
+          "path-tilde",
+          "path-abs"
+        ]
+      },
+      {
+        "file": "npm/optional_only_package.json",
+        "format": "npm",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "file": "npm/malformed_package.json",
+        "format": "npm",
+        "malformed": true,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "total": 0
+        },
+        "malformedHandled": false,
+        "extracted": []
+      },
+      {
+        "file": "python/requirements.txt",
+        "format": "python-requirements",
+        "malformed": false,
+        "registry": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        "nonRegistryKeptOut": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "total": 6
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "requests",
+          "django",
+          "flask",
+          "-r",
+          "direct-wheel",
+          "https",
+          "-",
+          "local-archive-1-0-0-tar-gz",
+          "name-with-sep",
+          "continued-pkg"
+        ]
+      },
+      {
+        "file": "python/requirements-dev.txt",
+        "format": "python-requirements",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "extracted": []
+      },
+      {
+        "file": "python/pyproject_pep621.toml",
+        "format": "python-pyproject",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "total": 1
+        },
+        "malformedHandled": null,
+        "extracted": []
+      },
+      {
+        "file": "python/pyproject_poetry.toml",
+        "format": "python-pyproject",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "total": 2
+        },
+        "malformedHandled": null,
+        "extracted": []
+      },
+      {
+        "file": "python/Pipfile",
+        "format": "python-pipfile",
+        "malformed": false,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "total": 2
+        },
+        "malformedHandled": null,
+        "extracted": []
+      },
+      {
+        "file": "python/malformed_pyproject.toml",
+        "format": "python-pyproject",
+        "malformed": true,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "total": 0
+        },
+        "malformedHandled": false,
+        "extracted": []
+      },
+      {
+        "file": "ruby/Gemfile.main",
+        "format": "ruby",
+        "malformed": false,
+        "registry": {
+          "tp": 6,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.6,
+          "recall": 1,
+          "f1": 0.7499999999999999
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "total": 4
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "rails",
+          "pg",
+          "sidekiq",
+          "rspec-rails",
+          "rubocop",
+          "rack",
+          "internal-git",
+          "internal-gh",
+          "internal-path",
+          "bitbucket-gem"
+        ]
+      },
+      {
+        "file": "ruby/Gemfile.sources",
+        "format": "ruby",
+        "malformed": false,
+        "registry": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8571428571428571,
+          "recall": 1,
+          "f1": 0.923076923076923
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "total": 0
+        },
+        "malformedHandled": null,
+        "extracted": [
+          "public-gem",
+          "conditional-gem",
+          "modifier-gem",
+          "private-gem-block",
+          "private-gem-with-source",
+          "private-option-gem",
+          "dynamic-#{ENV["
+        ]
+      }
+    ],
+    "perFormat": {
+      "npm": {
+        "fixtures": 4,
+        "registry": {
+          "tp": 4,
+          "fp": 15,
+          "fn": 5,
+          "precision": 0.21052631578947367,
+          "recall": 0.4444444444444444,
+          "f1": 0.2857142857142857
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 11,
+          "total": 11
+        },
+        "malformedTotal": 1,
+        "malformedHandled": 0
+      },
+      "python-requirements": {
+        "fixtures": 2,
+        "registry": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5,
+          "recall": 0.5555555555555556,
+          "f1": 0.5263157894736842
+        },
+        "nonRegistryKeptOut": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "total": 6
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      },
+      "python-pyproject": {
+        "fixtures": 3,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "total": 3
+        },
+        "malformedTotal": 1,
+        "malformedHandled": 0
+      },
+      "python-pipfile": {
+        "fixtures": 1,
+        "registry": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "nonRegistryKeptOut": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "total": 2
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      },
+      "ruby": {
+        "fixtures": 2,
+        "registry": {
+          "tp": 12,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.7058823529411765,
+          "recall": 1,
+          "f1": 0.8275862068965517
+        },
+        "nonRegistryKeptOut": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4,
+          "total": 4
+        },
+        "malformedTotal": 0,
+        "malformedHandled": 0
+      }
+    },
+    "total": {
+      "fixtures": 0,
+      "registry": {
+        "tp": 21,
+        "fp": 25,
+        "fn": 19,
+        "precision": 0.45652173913043476,
+        "recall": 0.525,
+        "f1": 0.48837209302325585
+      },
+      "nonRegistry": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "nonRegistryKeptOut": {
+        "tp": 9,
+        "fp": 8,
+        "fn": 17,
+        "total": 26,
+        "precision": 0,
+        "recall": 0.34615384615384615,
+        "f1": 0
+      }
+    }
+  },
+  "hints": {
+    "fixtureHintsPassed": 12,
+    "fixtureHintsTotal": 12,
+    "declarationHintsPassed": 6,
+    "declarationHintsTotal": 6,
+    "warningsPassed": 1,
+    "warningsTotal": 1,
+    "nonRegistryHintCorrect": 26,
+    "nonRegistryTotal": 26
+  },
+  "malformed": {
+    "total": 2,
+    "handledByV32": 2,
+    "handledByLegacy": 0
+  },
+  "discovery": {
+    "total": 18,
+    "passed": 18,
+    "checks": [
+      {
+        "name": "package.json",
+        "expected": "npm",
+        "actual": "npm",
+        "pass": true
+      },
+      {
+        "name": "sub/package.json",
+        "expected": "npm",
+        "actual": "npm",
+        "pass": true
+      },
+      {
+        "name": "requirements.txt",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "requirements-dev.txt",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "dev-requirements.txt",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "requirements.prod.txt",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "pyproject.toml",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "Pipfile",
+        "expected": "python",
+        "actual": "python",
+        "pass": true
+      },
+      {
+        "name": "Gemfile",
+        "expected": "ruby",
+        "actual": "ruby",
+        "pass": true
+      },
+      {
+        "name": "Gemfile.dev",
+        "expected": "ruby",
+        "actual": "ruby",
+        "pass": true
+      },
+      {
+        "name": "package-lock.json",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "Gemfile.lock",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "Pipfile.lock",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "poetry.lock",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "setup.py",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "environment.yml",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "README.md",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      },
+      {
+        "name": "notpackage.json",
+        "expected": null,
+        "actual": null,
+        "pass": true
+      }
+    ]
+  }
+}

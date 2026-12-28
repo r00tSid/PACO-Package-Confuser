@@ -111,3 +111,11 @@ progress {
 .medium-risk {
     color: orange;
 }
+
+.inconclusive {
+    color: #ffd75f;
+}
+
+.non-registry {
+    color: #7fd4ff;
+}

@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-26T08:18:27.341Z",
+  "version": "3.2.0",
+  "cases": [
+    {
+      "eco": "npm",
+      "name": "express",
+      "expected": "published",
+      "actual": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 507,
+      "pass": true
+    },
+    {
+      "eco": "npm",
+      "name": "@babel/core",
+      "expected": "published",
+      "actual": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 217,
+      "pass": true
+    },
+    {
+      "eco": "npm",
+      "name": "paco-smoke-nonexistent-npm-20261226",
+      "expected": "registry_absent",
+      "actual": "registry_absent",
+      "httpStatus": 404,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 410,
+      "pass": true
+    },
+    {
+      "eco": "pypi",
+      "name": "requests",
+      "expected": "published",
+      "actual": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 240,
+      "pass": true
+    },
+    {
+      "eco": "pypi",
+      "name": "flask",
+      "expected": "published",
+      "actual": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 362,
+      "pass": true
+    },
+    {
+      "eco": "pypi",
+      "name": "paco-smoke-nonexistent-pypi-20261226",
+      "expected": "registry_absent",
+      "actual": "registry_absent",
+      "httpStatus": 404,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 330,
+      "pass": true
+    },
+    {
+      "eco": "ruby",
+      "name": "rails",
+      "expected": "published",
+      "actual": "published",
+      "httpStatus": 200,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 1962,
+      "pass": true
+    },
+    {
+      "eco": "ruby",
+      "name": "paco-smoke-nonexistent-ruby-20261226",
+      "expected": "registry_absent",
+      "actual": "registry_absent",
+      "httpStatus": 404,
+      "error": null,
+      "attempts": 1,
+      "elapsedMs": 1151,
+      "pass": true
+    }
+  ],
+  "allPass": true,
+  "scopeChecks": {
+    "owned": {
+      "scope": "@fortawesome",
+      "result": {
+        "scope": "@fortawesome",
+        "ownership": "owned",
+        "packsFound": 5
+      },
+      "expected": "owned",
+      "pass": true
+    },
+    "unclaimed": {
+      "scope": "@paco-smoke-unclaimed-20261226-xyz",
+      "result": {
+        "scope": "@paco-smoke-unclaimed-20261226-xyz",
+        "ownership": "unclaimed",
+        "packsFound": 5
+      },
+      "expected": "unclaimed",
+      "pass": true
+    }
+  }
+}

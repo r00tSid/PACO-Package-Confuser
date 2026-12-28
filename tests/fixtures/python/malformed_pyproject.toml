@@ -1,0 +1,5 @@
+[project]
+name = "fixture-malformed"
+dependencies = [
+  "requests>=2.31",
+  "unterminated>=1.0

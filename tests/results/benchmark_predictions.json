@@ -1,0 +1,4938 @@
+{
+  "A": [
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-03",
+      "lookupName": "paco-bench-npm-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-04",
+      "lookupName": "paco-bench-npm-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-05",
+      "lookupName": "paco-bench-npm-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-06",
+      "lookupName": "paco-bench-npm-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-07",
+      "lookupName": "paco-bench-npm-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-08",
+      "lookupName": "paco-bench-npm-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-09",
+      "lookupName": "paco-bench-npm-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-10",
+      "lookupName": "paco-bench-npm-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-11",
+      "lookupName": "paco-bench-npm-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-12",
+      "lookupName": "paco-bench-npm-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-13",
+      "lookupName": "paco-bench-npm-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-14",
+      "lookupName": "paco-bench-npm-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-15",
+      "lookupName": "paco-bench-npm-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-16",
+      "lookupName": "paco-bench-npm-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-17",
+      "lookupName": "paco-bench-npm-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-18",
+      "lookupName": "paco-bench-npm-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-19",
+      "lookupName": "paco-bench-npm-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-20",
+      "lookupName": "paco-bench-npm-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-01",
+      "lookupName": "@paco-owned/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-02",
+      "lookupName": "@paco-owned/abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-03",
+      "lookupName": "@paco-owned/abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-04",
+      "lookupName": "@paco-owned/abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-unclaimed/abs-01",
+      "lookupName": "@paco-unclaimed/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-01",
+      "lookupName": "paco-bench-npm-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-02",
+      "lookupName": "paco-bench-npm-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-03",
+      "lookupName": "paco-bench-npm-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-04",
+      "lookupName": "paco-bench-npm-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-05",
+      "lookupName": "paco-bench-npm-abs-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-01",
+      "lookupName": "paco-bench-npm-rem-01"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-02",
+      "lookupName": "paco-bench-npm-rem-02"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-03",
+      "lookupName": "paco-bench-npm-rem-03"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-04",
+      "lookupName": "paco-bench-npm-rem-04"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-05",
+      "lookupName": "paco-bench-npm-rem-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-06",
+      "lookupName": "paco-bench-npm-rem-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-01",
+      "lookupName": "paco-bench-npm-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-02",
+      "lookupName": "paco-bench-npm-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-03",
+      "lookupName": "paco-bench-npm-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-04",
+      "lookupName": "paco-bench-npm-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-05",
+      "lookupName": "paco-bench-npm-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-06",
+      "lookupName": "paco-bench-npm-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-07",
+      "lookupName": "paco-bench-npm-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-08",
+      "lookupName": "paco-bench-npm-inc-08"
+    },
+    {
+      "truth": "published",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-file"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-ws"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-link"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-portal"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-git"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-gh"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-url"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-path"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-short"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-tilde"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-01",
+      "lookupName": "paco-bench-pypi-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-02",
+      "lookupName": "paco-bench-pypi-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-03",
+      "lookupName": "paco-bench-pypi-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-04",
+      "lookupName": "paco-bench-pypi-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-05",
+      "lookupName": "paco-bench-pypi-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-06",
+      "lookupName": "paco-bench-pypi-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-07",
+      "lookupName": "paco-bench-pypi-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-08",
+      "lookupName": "paco-bench-pypi-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-09",
+      "lookupName": "paco-bench-pypi-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-10",
+      "lookupName": "paco-bench-pypi-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-11",
+      "lookupName": "paco-bench-pypi-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-12",
+      "lookupName": "paco-bench-pypi-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-13",
+      "lookupName": "paco-bench-pypi-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-14",
+      "lookupName": "paco-bench-pypi-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-15",
+      "lookupName": "paco-bench-pypi-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-16",
+      "lookupName": "paco-bench-pypi-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-17",
+      "lookupName": "paco-bench-pypi-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-18",
+      "lookupName": "paco-bench-pypi-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-19",
+      "lookupName": "paco-bench-pypi-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-20",
+      "lookupName": "paco-bench-pypi-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-01",
+      "lookupName": "paco-bench-pypi-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-02",
+      "lookupName": "paco-bench-pypi-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-03",
+      "lookupName": "paco-bench-pypi-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-04",
+      "lookupName": "paco-bench-pypi-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-05",
+      "lookupName": "paco-bench-pypi-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-06",
+      "lookupName": "paco-bench-pypi-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-07",
+      "lookupName": "paco-bench-pypi-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-08",
+      "lookupName": "paco-bench-pypi-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-09",
+      "lookupName": "paco-bench-pypi-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-10",
+      "lookupName": "paco-bench-pypi-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-01",
+      "lookupName": "paco-bench-pypi-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-02",
+      "lookupName": "paco-bench-pypi-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-03",
+      "lookupName": "paco-bench-pypi-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-04",
+      "lookupName": "paco-bench-pypi-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-05",
+      "lookupName": "paco-bench-pypi-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-06",
+      "lookupName": "paco-bench-pypi-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-07",
+      "lookupName": "paco-bench-pypi-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-08",
+      "lookupName": "paco-bench-pypi-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_wheel_01-1.0-py3-none-any.whl"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_arch_01-1.0.tar.gz"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "not_extracted",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_url_01.tar.gz"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-01",
+      "lookupName": "paco-bench-ruby-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-02",
+      "lookupName": "paco-bench-ruby-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-03",
+      "lookupName": "paco-bench-ruby-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-04",
+      "lookupName": "paco-bench-ruby-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-05",
+      "lookupName": "paco-bench-ruby-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-06",
+      "lookupName": "paco-bench-ruby-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-07",
+      "lookupName": "paco-bench-ruby-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-08",
+      "lookupName": "paco-bench-ruby-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-09",
+      "lookupName": "paco-bench-ruby-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-10",
+      "lookupName": "paco-bench-ruby-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-11",
+      "lookupName": "paco-bench-ruby-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-12",
+      "lookupName": "paco-bench-ruby-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-13",
+      "lookupName": "paco-bench-ruby-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-14",
+      "lookupName": "paco-bench-ruby-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-15",
+      "lookupName": "paco-bench-ruby-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-16",
+      "lookupName": "paco-bench-ruby-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-17",
+      "lookupName": "paco-bench-ruby-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-18",
+      "lookupName": "paco-bench-ruby-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-19",
+      "lookupName": "paco-bench-ruby-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-20",
+      "lookupName": "paco-bench-ruby-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-01",
+      "lookupName": "paco-bench-ruby-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-02",
+      "lookupName": "paco-bench-ruby-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-03",
+      "lookupName": "paco-bench-ruby-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-04",
+      "lookupName": "paco-bench-ruby-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-05",
+      "lookupName": "paco-bench-ruby-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-06",
+      "lookupName": "paco-bench-ruby-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-07",
+      "lookupName": "paco-bench-ruby-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-08",
+      "lookupName": "paco-bench-ruby-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-09",
+      "lookupName": "paco-bench-ruby-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-10",
+      "lookupName": "paco-bench-ruby-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-01",
+      "lookupName": "paco-bench-ruby-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-02",
+      "lookupName": "paco-bench-ruby-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-03",
+      "lookupName": "paco-bench-ruby-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-04",
+      "lookupName": "paco-bench-ruby-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-05",
+      "lookupName": "paco-bench-ruby-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-06",
+      "lookupName": "paco-bench-ruby-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-07",
+      "lookupName": "paco-bench-ruby-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-08",
+      "lookupName": "paco-bench-ruby-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-04"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-03"
+    }
+  ],
+  "B": [
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-03",
+      "lookupName": "paco-bench-npm-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-04",
+      "lookupName": "paco-bench-npm-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-05",
+      "lookupName": "paco-bench-npm-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-06",
+      "lookupName": "paco-bench-npm-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-07",
+      "lookupName": "paco-bench-npm-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-08",
+      "lookupName": "paco-bench-npm-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-09",
+      "lookupName": "paco-bench-npm-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-10",
+      "lookupName": "paco-bench-npm-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-11",
+      "lookupName": "paco-bench-npm-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-12",
+      "lookupName": "paco-bench-npm-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-13",
+      "lookupName": "paco-bench-npm-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-14",
+      "lookupName": "paco-bench-npm-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-15",
+      "lookupName": "paco-bench-npm-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-16",
+      "lookupName": "paco-bench-npm-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-17",
+      "lookupName": "paco-bench-npm-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-18",
+      "lookupName": "paco-bench-npm-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-19",
+      "lookupName": "paco-bench-npm-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-20",
+      "lookupName": "paco-bench-npm-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-01",
+      "lookupName": "@paco-owned/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-02",
+      "lookupName": "@paco-owned/abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-03",
+      "lookupName": "@paco-owned/abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-04",
+      "lookupName": "@paco-owned/abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-unclaimed/abs-01",
+      "lookupName": "@paco-unclaimed/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-01",
+      "lookupName": "paco-bench-npm-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-02",
+      "lookupName": "paco-bench-npm-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-03",
+      "lookupName": "paco-bench-npm-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-04",
+      "lookupName": "paco-bench-npm-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-05",
+      "lookupName": "paco-bench-npm-abs-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-01",
+      "lookupName": "paco-bench-npm-rem-01"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-02",
+      "lookupName": "paco-bench-npm-rem-02"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-03",
+      "lookupName": "paco-bench-npm-rem-03"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-04",
+      "lookupName": "paco-bench-npm-rem-04"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-05",
+      "lookupName": "paco-bench-npm-rem-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-06",
+      "lookupName": "paco-bench-npm-rem-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-01",
+      "lookupName": "paco-bench-npm-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-02",
+      "lookupName": "paco-bench-npm-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-03",
+      "lookupName": "paco-bench-npm-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-04",
+      "lookupName": "paco-bench-npm-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-05",
+      "lookupName": "paco-bench-npm-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-06",
+      "lookupName": "paco-bench-npm-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-07",
+      "lookupName": "paco-bench-npm-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-08",
+      "lookupName": "paco-bench-npm-inc-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-file"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-ws"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-link"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-portal"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-git"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-gh"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-url"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-path"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-short"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-tilde"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-01",
+      "lookupName": "paco-bench-pypi-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-02",
+      "lookupName": "paco-bench-pypi-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-03",
+      "lookupName": "paco-bench-pypi-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-04",
+      "lookupName": "paco-bench-pypi-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-05",
+      "lookupName": "paco-bench-pypi-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-06",
+      "lookupName": "paco-bench-pypi-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-07",
+      "lookupName": "paco-bench-pypi-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-08",
+      "lookupName": "paco-bench-pypi-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-09",
+      "lookupName": "paco-bench-pypi-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-10",
+      "lookupName": "paco-bench-pypi-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-11",
+      "lookupName": "paco-bench-pypi-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-12",
+      "lookupName": "paco-bench-pypi-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-13",
+      "lookupName": "paco-bench-pypi-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-14",
+      "lookupName": "paco-bench-pypi-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-15",
+      "lookupName": "paco-bench-pypi-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-16",
+      "lookupName": "paco-bench-pypi-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-17",
+      "lookupName": "paco-bench-pypi-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-18",
+      "lookupName": "paco-bench-pypi-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-19",
+      "lookupName": "paco-bench-pypi-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-20",
+      "lookupName": "paco-bench-pypi-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-01",
+      "lookupName": "paco-bench-pypi-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-02",
+      "lookupName": "paco-bench-pypi-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-03",
+      "lookupName": "paco-bench-pypi-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-04",
+      "lookupName": "paco-bench-pypi-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-05",
+      "lookupName": "paco-bench-pypi-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-06",
+      "lookupName": "paco-bench-pypi-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-07",
+      "lookupName": "paco-bench-pypi-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-08",
+      "lookupName": "paco-bench-pypi-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-09",
+      "lookupName": "paco-bench-pypi-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-10",
+      "lookupName": "paco-bench-pypi-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-01",
+      "lookupName": "paco-bench-pypi-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-02",
+      "lookupName": "paco-bench-pypi-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-03",
+      "lookupName": "paco-bench-pypi-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-04",
+      "lookupName": "paco-bench-pypi-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-05",
+      "lookupName": "paco-bench-pypi-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-06",
+      "lookupName": "paco-bench-pypi-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-07",
+      "lookupName": "paco-bench-pypi-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-08",
+      "lookupName": "paco-bench-pypi-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_wheel_01-1.0-py3-none-any.whl"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_arch_01-1.0.tar.gz"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_url_01.tar.gz"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-01",
+      "lookupName": "paco-bench-ruby-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-02",
+      "lookupName": "paco-bench-ruby-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-03",
+      "lookupName": "paco-bench-ruby-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-04",
+      "lookupName": "paco-bench-ruby-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-05",
+      "lookupName": "paco-bench-ruby-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-06",
+      "lookupName": "paco-bench-ruby-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-07",
+      "lookupName": "paco-bench-ruby-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-08",
+      "lookupName": "paco-bench-ruby-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-09",
+      "lookupName": "paco-bench-ruby-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-10",
+      "lookupName": "paco-bench-ruby-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-11",
+      "lookupName": "paco-bench-ruby-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-12",
+      "lookupName": "paco-bench-ruby-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-13",
+      "lookupName": "paco-bench-ruby-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-14",
+      "lookupName": "paco-bench-ruby-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-15",
+      "lookupName": "paco-bench-ruby-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-16",
+      "lookupName": "paco-bench-ruby-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-17",
+      "lookupName": "paco-bench-ruby-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-18",
+      "lookupName": "paco-bench-ruby-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-19",
+      "lookupName": "paco-bench-ruby-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-20",
+      "lookupName": "paco-bench-ruby-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-01",
+      "lookupName": "paco-bench-ruby-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-02",
+      "lookupName": "paco-bench-ruby-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-03",
+      "lookupName": "paco-bench-ruby-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-04",
+      "lookupName": "paco-bench-ruby-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-05",
+      "lookupName": "paco-bench-ruby-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-06",
+      "lookupName": "paco-bench-ruby-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-07",
+      "lookupName": "paco-bench-ruby-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-08",
+      "lookupName": "paco-bench-ruby-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-09",
+      "lookupName": "paco-bench-ruby-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-10",
+      "lookupName": "paco-bench-ruby-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-01",
+      "lookupName": "paco-bench-ruby-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-02",
+      "lookupName": "paco-bench-ruby-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-03",
+      "lookupName": "paco-bench-ruby-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-04",
+      "lookupName": "paco-bench-ruby-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-05",
+      "lookupName": "paco-bench-ruby-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "no_output",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-06",
+      "lookupName": "paco-bench-ruby-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-07",
+      "lookupName": "paco-bench-ruby-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-08",
+      "lookupName": "paco-bench-ruby-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-04"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-03"
+    }
+  ],
+  "C": [
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-03",
+      "lookupName": "paco-bench-npm-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-04",
+      "lookupName": "paco-bench-npm-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-05",
+      "lookupName": "paco-bench-npm-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-06",
+      "lookupName": "paco-bench-npm-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-07",
+      "lookupName": "paco-bench-npm-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-08",
+      "lookupName": "paco-bench-npm-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-09",
+      "lookupName": "paco-bench-npm-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-10",
+      "lookupName": "paco-bench-npm-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-11",
+      "lookupName": "paco-bench-npm-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-12",
+      "lookupName": "paco-bench-npm-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-13",
+      "lookupName": "paco-bench-npm-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-14",
+      "lookupName": "paco-bench-npm-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-15",
+      "lookupName": "paco-bench-npm-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-16",
+      "lookupName": "paco-bench-npm-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-17",
+      "lookupName": "paco-bench-npm-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-18",
+      "lookupName": "paco-bench-npm-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-19",
+      "lookupName": "paco-bench-npm-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-pub-20",
+      "lookupName": "paco-bench-npm-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-01",
+      "lookupName": "@paco-owned/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-02",
+      "lookupName": "@paco-owned/abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-03",
+      "lookupName": "@paco-owned/abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-owned/abs-04",
+      "lookupName": "@paco-owned/abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "@paco-unclaimed/abs-01",
+      "lookupName": "@paco-unclaimed/abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-01",
+      "lookupName": "paco-bench-npm-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-02",
+      "lookupName": "paco-bench-npm-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-03",
+      "lookupName": "paco-bench-npm-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-04",
+      "lookupName": "paco-bench-npm-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-abs-05",
+      "lookupName": "paco-bench-npm-abs-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-01",
+      "lookupName": "paco-bench-npm-rem-01"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-02",
+      "lookupName": "paco-bench-npm-rem-02"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-03",
+      "lookupName": "paco-bench-npm-rem-03"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-04",
+      "lookupName": "paco-bench-npm-rem-04"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-05",
+      "lookupName": "paco-bench-npm-rem-05"
+    },
+    {
+      "truth": "removed",
+      "pred": "removed",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-rem-06",
+      "lookupName": "paco-bench-npm-rem-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-01",
+      "lookupName": "paco-bench-npm-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-02",
+      "lookupName": "paco-bench-npm-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-03",
+      "lookupName": "paco-bench-npm-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-04",
+      "lookupName": "paco-bench-npm-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-05",
+      "lookupName": "paco-bench-npm-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-06",
+      "lookupName": "paco-bench-npm-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-07",
+      "lookupName": "paco-bench-npm-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-inc-08",
+      "lookupName": "paco-bench-npm-inc-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-01",
+      "lookupName": "paco-bench-npm-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "npm",
+      "declaredName": "paco-bench-npm-alias-02",
+      "lookupName": "paco-bench-npm-pub-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-file"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-ws"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-link"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-portal"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-git"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-gh"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-url"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-path"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-short"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "npm",
+      "declaredName": "paco-nr-npm-tilde"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-01",
+      "lookupName": "paco-bench-pypi-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-02",
+      "lookupName": "paco-bench-pypi-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-03",
+      "lookupName": "paco-bench-pypi-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-04",
+      "lookupName": "paco-bench-pypi-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-05",
+      "lookupName": "paco-bench-pypi-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-06",
+      "lookupName": "paco-bench-pypi-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-07",
+      "lookupName": "paco-bench-pypi-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-08",
+      "lookupName": "paco-bench-pypi-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-09",
+      "lookupName": "paco-bench-pypi-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-10",
+      "lookupName": "paco-bench-pypi-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-11",
+      "lookupName": "paco-bench-pypi-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-12",
+      "lookupName": "paco-bench-pypi-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-13",
+      "lookupName": "paco-bench-pypi-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-14",
+      "lookupName": "paco-bench-pypi-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-15",
+      "lookupName": "paco-bench-pypi-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-16",
+      "lookupName": "paco-bench-pypi-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-17",
+      "lookupName": "paco-bench-pypi-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-18",
+      "lookupName": "paco-bench-pypi-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-19",
+      "lookupName": "paco-bench-pypi-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-pub-20",
+      "lookupName": "paco-bench-pypi-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-01",
+      "lookupName": "paco-bench-pypi-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-02",
+      "lookupName": "paco-bench-pypi-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-03",
+      "lookupName": "paco-bench-pypi-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-04",
+      "lookupName": "paco-bench-pypi-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-05",
+      "lookupName": "paco-bench-pypi-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-06",
+      "lookupName": "paco-bench-pypi-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-07",
+      "lookupName": "paco-bench-pypi-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-08",
+      "lookupName": "paco-bench-pypi-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-09",
+      "lookupName": "paco-bench-pypi-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-abs-10",
+      "lookupName": "paco-bench-pypi-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-01",
+      "lookupName": "paco-bench-pypi-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-02",
+      "lookupName": "paco-bench-pypi-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-03",
+      "lookupName": "paco-bench-pypi-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-04",
+      "lookupName": "paco-bench-pypi-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-05",
+      "lookupName": "paco-bench-pypi-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-06",
+      "lookupName": "paco-bench-pypi-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-07",
+      "lookupName": "paco-bench-pypi-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "pypi",
+      "declaredName": "paco-bench-pypi-inc-08",
+      "lookupName": "paco-bench-pypi-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-edit-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-direct-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_wheel_01-1.0-py3-none-any.whl"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_arch_01-1.0.tar.gz"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco-nr-py-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "pypi",
+      "declaredName": "paco_nr_py_url_01.tar.gz"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-01",
+      "lookupName": "paco-bench-ruby-pub-01"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-02",
+      "lookupName": "paco-bench-ruby-pub-02"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-03",
+      "lookupName": "paco-bench-ruby-pub-03"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-04",
+      "lookupName": "paco-bench-ruby-pub-04"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-05",
+      "lookupName": "paco-bench-ruby-pub-05"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-06",
+      "lookupName": "paco-bench-ruby-pub-06"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-07",
+      "lookupName": "paco-bench-ruby-pub-07"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-08",
+      "lookupName": "paco-bench-ruby-pub-08"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-09",
+      "lookupName": "paco-bench-ruby-pub-09"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-10",
+      "lookupName": "paco-bench-ruby-pub-10"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-11",
+      "lookupName": "paco-bench-ruby-pub-11"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-12",
+      "lookupName": "paco-bench-ruby-pub-12"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-13",
+      "lookupName": "paco-bench-ruby-pub-13"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-14",
+      "lookupName": "paco-bench-ruby-pub-14"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-15",
+      "lookupName": "paco-bench-ruby-pub-15"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-16",
+      "lookupName": "paco-bench-ruby-pub-16"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-17",
+      "lookupName": "paco-bench-ruby-pub-17"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-18",
+      "lookupName": "paco-bench-ruby-pub-18"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-19",
+      "lookupName": "paco-bench-ruby-pub-19"
+    },
+    {
+      "truth": "published",
+      "pred": "published",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-pub-20",
+      "lookupName": "paco-bench-ruby-pub-20"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-01",
+      "lookupName": "paco-bench-ruby-abs-01"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-02",
+      "lookupName": "paco-bench-ruby-abs-02"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-03",
+      "lookupName": "paco-bench-ruby-abs-03"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-04",
+      "lookupName": "paco-bench-ruby-abs-04"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-05",
+      "lookupName": "paco-bench-ruby-abs-05"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-06",
+      "lookupName": "paco-bench-ruby-abs-06"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-07",
+      "lookupName": "paco-bench-ruby-abs-07"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-08",
+      "lookupName": "paco-bench-ruby-abs-08"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-09",
+      "lookupName": "paco-bench-ruby-abs-09"
+    },
+    {
+      "truth": "registry_absent",
+      "pred": "registry_absent",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-abs-10",
+      "lookupName": "paco-bench-ruby-abs-10"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-01",
+      "lookupName": "paco-bench-ruby-inc-01"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-02",
+      "lookupName": "paco-bench-ruby-inc-02"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-03",
+      "lookupName": "paco-bench-ruby-inc-03"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-04",
+      "lookupName": "paco-bench-ruby-inc-04"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-05",
+      "lookupName": "paco-bench-ruby-inc-05"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-06",
+      "lookupName": "paco-bench-ruby-inc-06"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-07",
+      "lookupName": "paco-bench-ruby-inc-07"
+    },
+    {
+      "truth": "inconclusive",
+      "pred": "inconclusive",
+      "eco": "ruby",
+      "declaredName": "paco-bench-ruby-inc-08",
+      "lookupName": "paco-bench-ruby-inc-08"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-git-04"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-gh-03"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-01"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-02"
+    },
+    {
+      "truth": "non_registry",
+      "pred": "non_registry",
+      "eco": "ruby",
+      "declaredName": "paco-nr-ruby-path-03"
+    }
+  ],
+  "extractionA": [
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": false,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": true
+    }
+  ],
+  "extractionB": [
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "removed",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "published",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "registry_absent",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "inconclusive",
+      "extracted": true,
+      "nameMatch": true,
+      "extractedAsRegistry": true
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    },
+    {
+      "truth": "non_registry",
+      "extracted": true,
+      "nameMatch": false,
+      "extractedAsRegistry": false
+    }
+  ]
+}

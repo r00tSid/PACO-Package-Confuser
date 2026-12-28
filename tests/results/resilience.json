@@ -1,0 +1,851 @@
+{
+  "generatedAt": "2026-12-26T08:40:15.073Z",
+  "version": "3.2.0",
+  "client": {
+    "total": 15,
+    "passed": 15,
+    "cases": [
+      {
+        "id": "timeout_no_retry",
+        "eco": "npm",
+        "name": "case-timeout-no-retry",
+        "options": {
+          "timeoutMs": 250,
+          "maxRetries": 0,
+          "backoffMs": 40
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "timeout",
+          "attempts": 1,
+          "minElapsed": 240,
+          "maxElapsed": 1500
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "timeout",
+          "attempts": 1,
+          "httpStatus": null,
+          "elapsedMs": 265,
+          "wallMs": 267,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "timeout_exhausted",
+        "eco": "npm",
+        "name": "case-timeout-exhausted",
+        "options": {
+          "timeoutMs": 150,
+          "maxRetries": 2,
+          "backoffMs": 40
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "timeout",
+          "attempts": 3,
+          "minElapsed": 500,
+          "maxElapsed": 2500
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "timeout",
+          "attempts": 3,
+          "httpStatus": null,
+          "elapsedMs": 579,
+          "wallMs": 579,
+          "waitMs": 120,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "transient_503_recover",
+        "eco": "npm",
+        "name": "case-503-recover",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 60
+        },
+        "expected": {
+          "state": "published",
+          "error": null,
+          "attempts": 2,
+          "minElapsed": 50,
+          "maxElapsed": 1500
+        },
+        "actual": {
+          "state": "published",
+          "label": "Published",
+          "error": null,
+          "attempts": 2,
+          "httpStatus": 200,
+          "elapsedMs": 106,
+          "wallMs": 106,
+          "waitMs": 60,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "transient_429_retry_after_1s",
+        "eco": "npm",
+        "name": "case-429-retry-after",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 20
+        },
+        "expected": {
+          "state": "published",
+          "error": null,
+          "attempts": 2,
+          "minElapsed": 950,
+          "maxElapsed": 3000,
+          "usedRetryAfter": true,
+          "minWait": 950
+        },
+        "actual": {
+          "state": "published",
+          "label": "Published",
+          "error": null,
+          "attempts": 2,
+          "httpStatus": 200,
+          "elapsedMs": 1013,
+          "wallMs": 1013,
+          "waitMs": 1000,
+          "usedRetryAfter": true
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true,
+          "usedRetryAfter": true,
+          "wait": true
+        },
+        "pass": true
+      },
+      {
+        "id": "retry_after_capped",
+        "eco": "npm",
+        "name": "case-429-cap",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 20,
+          "maxRetryAfterMs": 300
+        },
+        "expected": {
+          "state": "published",
+          "error": null,
+          "attempts": 2,
+          "minElapsed": 280,
+          "maxElapsed": 1500,
+          "usedRetryAfter": true,
+          "minWait": 290,
+          "maxWait": 700
+        },
+        "actual": {
+          "state": "published",
+          "label": "Published",
+          "error": null,
+          "attempts": 2,
+          "httpStatus": 200,
+          "elapsedMs": 314,
+          "wallMs": 314,
+          "waitMs": 300,
+          "usedRetryAfter": true
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true,
+          "usedRetryAfter": true,
+          "wait": true,
+          "waitMax": true
+        },
+        "pass": true
+      },
+      {
+        "id": "connection_reset_recover",
+        "eco": "npm",
+        "name": "case-reset-recover",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "published",
+          "error": null,
+          "attempts": 2,
+          "minElapsed": 40,
+          "maxElapsed": 1500
+        },
+        "actual": {
+          "state": "published",
+          "label": "Published",
+          "error": null,
+          "attempts": 2,
+          "httpStatus": 200,
+          "elapsedMs": 61,
+          "wallMs": 61,
+          "waitMs": 50,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "503_exhausted",
+        "eco": "npm",
+        "name": "case-503-exhausted",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "http_503",
+          "attempts": 3,
+          "minElapsed": 140,
+          "maxElapsed": 1500,
+          "minWait": 140
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "http_503",
+          "attempts": 3,
+          "httpStatus": 503,
+          "elapsedMs": 168,
+          "wallMs": 168,
+          "waitMs": 150,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true,
+          "wait": true
+        },
+        "pass": true
+      },
+      {
+        "id": "403_non_retryable",
+        "eco": "npm",
+        "name": "case-403",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "http_403",
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "http_403",
+          "attempts": 1,
+          "httpStatus": 403,
+          "elapsedMs": 4,
+          "wallMs": 4,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "malformed_json_200",
+        "eco": "npm",
+        "name": "case-malformed-json",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "malformed_json",
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "malformed_json",
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 9,
+          "wallMs": 10,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "not_found_404",
+        "eco": "npm",
+        "name": "case-404",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "registry_absent",
+          "error": null,
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "registry_absent",
+          "label": "Not Found",
+          "error": null,
+          "attempts": 1,
+          "httpStatus": 404,
+          "elapsedMs": 5,
+          "wallMs": 5,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "unpublished_200",
+        "eco": "npm",
+        "name": "case-removed",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "removed",
+          "error": null,
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "removed",
+          "label": "Unpublished",
+          "error": null,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 8,
+          "wallMs": 8,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "ruby_truncated_body",
+        "eco": "ruby",
+        "name": "case-truncated",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "inconclusive",
+          "error": "empty_or_truncated_body",
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "inconclusive",
+          "label": "Inconclusive",
+          "error": "empty_or_truncated_body",
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 7,
+          "wallMs": 7,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "ruby_404",
+        "eco": "ruby",
+        "name": "case-404",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "registry_absent",
+          "error": null,
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "registry_absent",
+          "label": "Not Found",
+          "error": null,
+          "attempts": 1,
+          "httpStatus": 404,
+          "elapsedMs": 6,
+          "wallMs": 6,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "ruby_yanked_html",
+        "eco": "ruby",
+        "name": "case-removed-page",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "removed",
+          "error": null,
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "removed",
+          "label": "Unpublished",
+          "error": null,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 4,
+          "wallMs": 4,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      },
+      {
+        "id": "ruby_removed_json",
+        "eco": "ruby",
+        "name": "case-removed-json",
+        "options": {
+          "timeoutMs": 1000,
+          "maxRetries": 2,
+          "backoffMs": 50
+        },
+        "expected": {
+          "state": "removed",
+          "error": null,
+          "attempts": 1,
+          "minElapsed": 0,
+          "maxElapsed": 500
+        },
+        "actual": {
+          "state": "removed",
+          "label": "Unpublished",
+          "error": null,
+          "attempts": 1,
+          "httpStatus": 200,
+          "elapsedMs": 10,
+          "wallMs": 10,
+          "waitMs": 0,
+          "usedRetryAfter": false
+        },
+        "checks": {
+          "state": true,
+          "error": true,
+          "attempts": true,
+          "elapsed": true,
+          "elapsedReported": true
+        },
+        "pass": true
+      }
+    ],
+    "scopeChecks": {
+      "actual": {
+        "owned": {
+          "scope": "@paco-owned",
+          "ownership": "owned",
+          "packsFound": 1
+        },
+        "unclaimed": {
+          "scope": "@paco-unclaimed",
+          "ownership": "unclaimed",
+          "packsFound": 0
+        }
+      },
+      "checks": {
+        "owned": true,
+        "unclaimed": true
+      },
+      "pass": true
+    },
+    "retryAfterParse": {
+      "seconds": 2000,
+      "zero": 0,
+      "httpDate": 5000,
+      "invalid": null,
+      "missing": null
+    }
+  },
+  "persistence": {
+    "totalLookups": 120,
+    "phases": [
+      {
+        "phase": "before_kill_1",
+        "processed": 40,
+        "nextIndex": 40,
+        "outcomes": 40,
+        "snapshotBytes": 33156,
+        "requests": 40
+      },
+      {
+        "phase": "before_kill_2",
+        "processed": 40,
+        "nextIndex": 80,
+        "outcomes": 80,
+        "snapshotBytes": 46996,
+        "requests": 80
+      },
+      {
+        "phase": "final",
+        "processed": 40,
+        "nextIndex": 120,
+        "outcomes": 120,
+        "finished": true,
+        "requests": 120
+      }
+    ],
+    "requestCount": 120,
+    "duplicateRequests": 0,
+    "outcomeCount": 120,
+    "finished": true,
+    "allPublished": true,
+    "counts": {
+      "manifests": 1,
+      "declarations": 120,
+      "lookups": 120,
+      "scanned": 120,
+      "published": 120,
+      "absent": 0,
+      "removed": 0,
+      "inconclusive": 0,
+      "nonRegistry": 0,
+      "parseErrors": 0
+    },
+    "resumeChecks": {
+      "snapshotNextIndexFirst": true,
+      "snapshotNextIndexSecond": true,
+      "noDuplicateRequests": true,
+      "outcomesComplete": true,
+      "allStatesPreserved": true,
+      "searchNotCalled": true
+    },
+    "pass": true
+  },
+  "requests": {
+    "totalRequests": 23,
+    "searchRequests": 2,
+    "requestsByKey": {
+      "npm:case-timeout-no-retry": 1,
+      "npm:case-timeout-exhausted": 3,
+      "npm:case-503-recover": 2,
+      "npm:case-429-retry-after": 2,
+      "npm:case-429-cap": 2,
+      "npm:case-reset-recover": 2,
+      "npm:case-503-exhausted": 3,
+      "npm:case-403": 1,
+      "npm:case-malformed-json": 1,
+      "npm:case-404": 1,
+      "npm:case-removed": 1,
+      "ruby:case-truncated": 1,
+      "ruby:case-404": 1,
+      "ruby:case-removed-page": 1,
+      "ruby:case-removed-json": 1
+    },
+    "requestLog": [
+      {
+        "key": "npm:case-timeout-no-retry",
+        "eco": "npm",
+        "name": "case-timeout-no-retry",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274412266
+      },
+      {
+        "key": "npm:case-timeout-exhausted",
+        "eco": "npm",
+        "name": "case-timeout-exhausted",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274412387
+      },
+      {
+        "key": "npm:case-timeout-exhausted",
+        "eco": "npm",
+        "name": "case-timeout-exhausted",
+        "attempt": 2,
+        "stepIdx": 0,
+        "at": 1798274412567
+      },
+      {
+        "key": "npm:case-timeout-exhausted",
+        "eco": "npm",
+        "name": "case-timeout-exhausted",
+        "attempt": 3,
+        "stepIdx": 0,
+        "at": 1798274412801
+      },
+      {
+        "key": "npm:case-503-recover",
+        "eco": "npm",
+        "name": "case-503-recover",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274412952
+      },
+      {
+        "key": "npm:case-503-recover",
+        "eco": "npm",
+        "name": "case-503-recover",
+        "attempt": 2,
+        "stepIdx": 1,
+        "at": 1798274413051
+      },
+      {
+        "key": "npm:case-429-retry-after",
+        "eco": "npm",
+        "name": "case-429-retry-after",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274413058
+      },
+      {
+        "key": "npm:case-429-retry-after",
+        "eco": "npm",
+        "name": "case-429-retry-after",
+        "attempt": 2,
+        "stepIdx": 1,
+        "at": 1798274414064
+      },
+      {
+        "key": "npm:case-429-cap",
+        "eco": "npm",
+        "name": "case-429-cap",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414070
+      },
+      {
+        "key": "npm:case-429-cap",
+        "eco": "npm",
+        "name": "case-429-cap",
+        "attempt": 2,
+        "stepIdx": 1,
+        "at": 1798274414378
+      },
+      {
+        "key": "npm:case-reset-recover",
+        "eco": "npm",
+        "name": "case-reset-recover",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414383
+      },
+      {
+        "key": "npm:case-reset-recover",
+        "eco": "npm",
+        "name": "case-reset-recover",
+        "attempt": 2,
+        "stepIdx": 1,
+        "at": 1798274414439
+      },
+      {
+        "key": "npm:case-503-exhausted",
+        "eco": "npm",
+        "name": "case-503-exhausted",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414446
+      },
+      {
+        "key": "npm:case-503-exhausted",
+        "eco": "npm",
+        "name": "case-503-exhausted",
+        "attempt": 2,
+        "stepIdx": 0,
+        "at": 1798274414501
+      },
+      {
+        "key": "npm:case-503-exhausted",
+        "eco": "npm",
+        "name": "case-503-exhausted",
+        "attempt": 3,
+        "stepIdx": 0,
+        "at": 1798274414608
+      },
+      {
+        "key": "npm:case-403",
+        "eco": "npm",
+        "name": "case-403",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414613
+      },
+      {
+        "key": "npm:case-malformed-json",
+        "eco": "npm",
+        "name": "case-malformed-json",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414618
+      },
+      {
+        "key": "npm:case-404",
+        "eco": "npm",
+        "name": "case-404",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414628
+      },
+      {
+        "key": "npm:case-removed",
+        "eco": "npm",
+        "name": "case-removed",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414633
+      },
+      {
+        "key": "ruby:case-truncated",
+        "eco": "ruby",
+        "name": "case-truncated",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414641
+      },
+      {
+        "key": "ruby:case-404",
+        "eco": "ruby",
+        "name": "case-404",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414649
+      },
+      {
+        "key": "ruby:case-removed-page",
+        "eco": "ruby",
+        "name": "case-removed-page",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414654
+      },
+      {
+        "key": "ruby:case-removed-json",
+        "eco": "ruby",
+        "name": "case-removed-json",
+        "attempt": 1,
+        "stepIdx": 0,
+        "at": 1798274414658
+      }
+    ]
+  }
+}

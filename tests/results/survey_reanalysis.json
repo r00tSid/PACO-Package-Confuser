@@ -1,0 +1,296 @@
+{
+  "generatedAt": "2026-12-26T08:17:55.677Z",
+  "source": "Published survey counts (19 March 2026 collection; 28 October 2026 re-query); no new survey run",
+  "unitsNote": "File-level and lookup-level proportions use different denominators and are not interchangeable; lookups are not independent.",
+  "prevalence": {
+    "npm": {
+      "filesWithFindings": 3,
+      "filesScanned": 298,
+      "fileRate": 0.010067114093959731,
+      "fileCI95": [
+        0.003429520408178245,
+        0.029175208111041982
+      ],
+      "findings": 6,
+      "lookups": 1790,
+      "lookupRate": 0.0033519553072625698,
+      "lookupCI95": [
+        0.0015371089464485317,
+        0.007293916082434791
+      ]
+    },
+    "pypi": {
+      "filesWithFindings": 5,
+      "filesScanned": 279,
+      "fileRate": 0.017921146953405017,
+      "fileCI95": [
+        0.007678525820803427,
+        0.04125863805328353
+      ],
+      "findings": 5,
+      "lookups": 786,
+      "lookupRate": 0.006361323155216285,
+      "lookupCI95": [
+        0.0027201478146870652,
+        0.01480420301055411
+      ]
+    },
+    "ruby": {
+      "filesWithFindings": 6,
+      "filesScanned": 176,
+      "fileRate": 0.03409090909090909,
+      "fileCI95": [
+        0.015716059604676764,
+        0.07236962944930497
+      ],
+      "findings": 10,
+      "lookups": 886,
+      "lookupRate": 0.011286681715575621,
+      "lookupCI95": [
+        0.006142085372340044,
+        0.020650843395320643
+      ]
+    },
+    "all": {
+      "filesWithFindings": 14,
+      "filesScanned": 753,
+      "fileRate": 0.01859229747675963,
+      "fileCI95": [
+        0.011106811562048112,
+        0.030964692911701647
+      ],
+      "findings": 21,
+      "lookups": 3462,
+      "lookupRate": 0.006065857885615251,
+      "lookupCI95": [
+        0.003970939152307791,
+        0.00925570706488311
+      ]
+    }
+  },
+  "comparisons": {
+    "rubyVsOtherFileLevel": {
+      "table": [
+        [
+          6,
+          170
+        ],
+        [
+          8,
+          569
+        ]
+      ],
+      "oddsRatio": 2.510294117647059,
+      "oddsRatioCI": [
+        0.8590956458793132,
+        7.3351280352999
+      ],
+      "pTwoSided": 0.10640708334665366,
+      "pGreaterOneSided": 0.08322787627618158,
+      "pLessOneSided": 0.9742018688221892
+    },
+    "threeEcosystemChiSquare": {
+      "chi2": 3.5108065519800697,
+      "df": 2,
+      "p": 0.17283752701059132,
+      "n": 753,
+      "cramersV": 0.06828195735214926,
+      "expected": [
+        [
+          5.54050464807437,
+          292.4594953519256
+        ],
+        [
+          5.187250996015936,
+          273.81274900398404
+        ],
+        [
+          3.2722443559096948,
+          172.7277556440903
+        ]
+      ]
+    },
+    "pairwiseFileLevel": {
+      "npm_vs_pypi": {
+        "table": [
+          [
+            3,
+            295
+          ],
+          [
+            5,
+            274
+          ]
+        ],
+        "oddsRatio": 0.5572881355932203,
+        "oddsRatioCI": [
+          0.13193532343782816,
+          2.353956908434134
+        ],
+        "pTwoSided": 0.49223303152119974,
+        "pGreaterOneSided": 0.8776868624002374,
+        "pLessOneSided": 0.3267613639473285
+      },
+      "npm_vs_rubygems": {
+        "table": [
+          [
+            3,
+            295
+          ],
+          [
+            6,
+            170
+          ]
+        ],
+        "oddsRatio": 0.288135593220339,
+        "oddsRatioCI": [
+          0.07114613702220132,
+          1.1669237931291956
+        ],
+        "pTwoSided": 0.08348415152001834,
+        "pGreaterOneSided": 0.9848046303837334,
+        "pLessOneSided": 0.06882349258776801
+      },
+      "pypi_vs_rubygems": {
+        "table": [
+          [
+            5,
+            274
+          ],
+          [
+            6,
+            170
+          ]
+        ],
+        "oddsRatio": 0.5170316301703163,
+        "oddsRatioCI": [
+          0.15539332020298072,
+          1.7202908480711325
+        ],
+        "pTwoSided": 0.34996170259024584,
+        "pGreaterOneSided": 0.9185227600935136,
+        "pLessOneSided": 0.21558794785850705
+      }
+    },
+    "lookupLevelExploratory": {
+      "table": [
+        [
+          10,
+          876
+        ],
+        [
+          11,
+          2565
+        ]
+      ],
+      "oddsRatio": 2.661892901618929,
+      "oddsRatioCI": [
+        1.12663990964072,
+        6.289208964689374
+      ],
+      "pTwoSided": 0.04017903965738013,
+      "pGreaterOneSided": 0.023852743780371215,
+      "pLessOneSided": 0.9924129280230994
+    }
+  },
+  "adjudication": [
+    {
+      "name": "Potential dependency-confusion candidate (Level 2)",
+      "npm": 2,
+      "pypi": 0,
+      "ruby": 4,
+      "total": 6,
+      "proportion": 0.2857142857142857,
+      "ci95": [
+        0.1381386295212213,
+        0.49956380716085597
+      ]
+    },
+    {
+      "name": "Standard-library or built-in module",
+      "npm": 0,
+      "pypi": 1,
+      "ruby": 0,
+      "total": 1,
+      "proportion": 0.047619047619047616,
+      "ci95": [
+        0.008455987809826399,
+        0.22669360074122563
+      ]
+    },
+    {
+      "name": "Invalid or typographical entry",
+      "npm": 0,
+      "pypi": 4,
+      "ruby": 1,
+      "total": 5,
+      "proportion": 0.23809523809523808,
+      "ci95": [
+        0.10628013022636468,
+        0.4509117368295075
+      ]
+    },
+    {
+      "name": "Removed or unavailable package",
+      "npm": 0,
+      "pypi": 0,
+      "ruby": 3,
+      "total": 3,
+      "proportion": 0.14285714285714285,
+      "ci95": [
+        0.04981012499725268,
+        0.34636060280620945
+      ]
+    },
+    {
+      "name": "Private registry or owned scope (not claimable)",
+      "npm": 3,
+      "pypi": 0,
+      "ruby": 1,
+      "total": 4,
+      "proportion": 0.19047619047619047,
+      "ci95": [
+        0.07667565052761793,
+        0.40000564690204926
+      ]
+    },
+    {
+      "name": "Uncertain",
+      "npm": 1,
+      "pypi": 0,
+      "ruby": 1,
+      "total": 2,
+      "proportion": 0.09523809523809523,
+      "ci95": [
+        0.02651876743807452,
+        0.2891413907391826
+      ]
+    }
+  ],
+  "agreement": {
+    "agreed": 21,
+    "total": 21,
+    "observedPrecision": 1,
+    "ci95": [
+      0.8453609810751531,
+      1
+    ]
+  },
+  "candidateSensitivity": {
+    "base": {
+      "candidates": 6,
+      "findings": 21,
+      "share": 0.2857142857142857
+    },
+    "excludingUncertain": {
+      "candidates": 6,
+      "findings": 19,
+      "share": 0.3157894736842105
+    },
+    "uncertainAsCandidates": {
+      "candidates": 8,
+      "findings": 21,
+      "share": 0.38095238095238093
+    }
+  }
+}

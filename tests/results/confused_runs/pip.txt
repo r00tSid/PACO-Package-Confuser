@@ -1,0 +1,53 @@
+Checking: https://pypi.org/project/absl-py/ : 200 OK
+Checking: https://pypi.org/project/aiohttp/ : 200 OK
+Checking: https://pypi.org/project/cffi/ : 200 OK
+Checking: https://pypi.org/project/click/ : 200 OK
+Checking: https://pypi.org/project/comm/ : 200 OK
+Checking: https://pypi.org/project/conda/ : 200 OK
+Checking: https://pypi.org/project/cython/ : 200 OK
+Checking: https://pypi.org/project/executin/ : 200 OK
+Checking: https://pypi.org/project/filelock/ : 200 OK
+Checking: https://pypi.org/project/frozenlist/ : 200 OK
+Checking: https://pypi.org/project/google-auth-oauthlib/ : 200 OK
+Checking: https://pypi.org/project/intel-cmplr-lic-rt/ : 200 OK
+Checking: https://pypi.org/project/ipykernel/ : 200 OK
+Checking: https://pypi.org/project/ipython/ : 200 OK
+Checking: https://pypi.org/project/joblib/ : 200 OK
+Checking: https://pypi.org/project/kiwisolver/ : 200 OK
+Checking: https://pypi.org/project/librosa/ : 200 OK
+Checking: https://pypi.org/project/lit/ : 200 OK
+Checking: https://pypi.org/project/MarkupSafe/ : 200 OK
+Checking: https://pypi.org/project/matplotlib/ : 200 OK
+Checking: https://pypi.org/project/mkl/ : 200 OK
+Checking: https://pypi.org/project/mmcv/ : 200 OK
+Checking: https://pypi.org/project/pathtools/ : 200 OK
+Checking: https://pypi.org/project/pexpect/ : 200 OK
+Checking: https://pypi.org/project/pickle/ : 200 OK
+Checking: https://pypi.org/project/pyasn1/ : 200 OK
+Checking: https://pypi.org/project/pycocotools/ : 200 OK
+Checking: https://pypi.org/project/pyparsing/ : 200 OK
+Checking: https://pypi.org/project/pyrender/ : 200 OK
+Checking: https://pypi.org/project/python/ : 200 OK
+Checking: https://pypi.org/project/pytorch-warmup/ : 200 OK
+Checking: https://pypi.org/project/PyYAML/ : 200 OK
+Checking: https://pypi.org/project/qiskit_aer/ : 200 OK
+Checking: https://pypi.org/project/qiskit_ibm_runtime/ : 200 OK
+Checking: https://pypi.org/project/rdkit/ : 200 OK
+Checking: https://pypi.org/project/tbb/ : 200 OK
+Checking: https://pypi.org/project/tensorboard/ : 200 OK
+Checking: https://pypi.org/project/tensorboard-data-server/ : 200 OK
+Checking: https://pypi.org/project/tensorboardX/ : 200 OK
+Checking: https://pypi.org/project/tomli/ : 200 OK
+Checking: https://pypi.org/project/torchstat/ : 200 OK
+Checking: https://pypi.org/project/traitlets/ : 200 OK
+Checking: https://pypi.org/project/trimesh/ : 200 OK
+Checking: https://pypi.org/project/umap/ : 200 OK
+Checking: https://pypi.org/project/urllib3/ : 200 OK
+Checking: https://pypi.org/project/wandb/ : 200 OK
+Checking: https://pypi.org/project/wcwidth/ : 200 OK
+Checking: https://pypi.org/project/yarl/ : 200 OK
+[*] All packages seem to be available in the public repositories. 
+
+In case your application uses private repositories please make sure that those namespaces in 
+public repositories are controlled by a trusted party.
+

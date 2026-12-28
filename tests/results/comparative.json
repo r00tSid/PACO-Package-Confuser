@@ -1,0 +1,1112 @@
+{
+  "generatedAt": "2026-12-26T08:38:52.751Z",
+  "pacoVersion": "3.2.0",
+  "corpus": {
+    "total": 144,
+    "perEco": {
+      "npm": 48,
+      "pypi": 48,
+      "ruby": 48
+    },
+    "findingsUnique": 20,
+    "findingOccurrences": 21,
+    "sourceCounts": {
+      "registry": 126,
+      "nonRegistry": 18
+    },
+    "gtPositives": 11,
+    "gtClassCounts": {
+      "non_registry": 18,
+      "published": 114,
+      "registry_absent": 11,
+      "removed": 1
+    }
+  },
+  "groundTruth": {
+    "file": "results/ground_truth.json",
+    "targetDefinition": "registry-sourced declaration with independent live probe HTTP 404",
+    "nonRegistryHandling": "non-registry declarations are outside the registry-resolution target; incorrectly flagging them is a false positive in the binary table"
+  },
+  "paco": {
+    "overall": {
+      "n": 144,
+      "positives": 11,
+      "negatives": 133,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "tn": 133,
+      "precision": 1,
+      "precisionCI": [
+        0.7411670330319684,
+        1
+      ],
+      "recall": 1,
+      "recallCI": [
+        0.7411670330319684,
+        1
+      ],
+      "f1": 1,
+      "f1CI_bootstrap": [
+        1,
+        1
+      ],
+      "specificity": 1,
+      "specificityCI": [
+        0.9719276683119282,
+        1
+      ],
+      "fpr": 0,
+      "fprCI": [
+        0,
+        0.02807233168807166
+      ],
+      "fnr": 0,
+      "fnrCI": [
+        0,
+        0.2588329669680317
+      ],
+      "accuracy": 1,
+      "accuracyCI": [
+        0.9740163628569635,
+        1
+      ]
+    },
+    "perEco": {
+      "npm": {
+        "n": 48,
+        "positives": 3,
+        "negatives": 45,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 45,
+        "precision": 1,
+        "precisionCI": [
+          0.4385029682449546,
+          1
+        ],
+        "recall": 1,
+        "recallCI": [
+          0.4385029682449546,
+          1
+        ],
+        "f1": 1,
+        "f1CI_bootstrap": [
+          0,
+          1
+        ],
+        "specificity": 1,
+        "specificityCI": [
+          0.9213484012671117,
+          1
+        ],
+        "fpr": 0,
+        "fprCI": [
+          0,
+          0.07865159873288836
+        ],
+        "fnr": 0,
+        "fnrCI": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "accuracy": 1,
+        "accuracyCI": [
+          0.9258998703338824,
+          0.9999999999999999
+        ]
+      },
+      "pypi": {
+        "n": 48,
+        "positives": 4,
+        "negatives": 44,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "precision": 1,
+        "precisionCI": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1,
+        "recallCI": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1,
+        "f1CI_bootstrap": [
+          1,
+          1
+        ],
+        "specificity": 1,
+        "specificityCI": [
+          0.9197043962415192,
+          1
+        ],
+        "fpr": 0,
+        "fprCI": [
+          0,
+          0.08029560375848066
+        ],
+        "fnr": 0,
+        "fnrCI": [
+          0,
+          0.4898908364545973
+        ],
+        "accuracy": 1,
+        "accuracyCI": [
+          0.9258998703338824,
+          0.9999999999999999
+        ]
+      },
+      "ruby": {
+        "n": 48,
+        "positives": 4,
+        "negatives": 44,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "precision": 1,
+        "precisionCI": [
+          0.5101091635454027,
+          1
+        ],
+        "recall": 1,
+        "recallCI": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 1,
+        "f1CI_bootstrap": [
+          1,
+          1
+        ],
+        "specificity": 1,
+        "specificityCI": [
+          0.9197043962415192,
+          1
+        ],
+        "fpr": 0,
+        "fprCI": [
+          0,
+          0.08029560375848066
+        ],
+        "fnr": 0,
+        "fnrCI": [
+          0,
+          0.4898908364545973
+        ],
+        "accuracy": 1,
+        "accuracyCI": [
+          0.9258998703338824,
+          0.9999999999999999
+        ]
+      }
+    },
+    "nonRegistry": {
+      "total": 18,
+      "flagged": 0,
+      "rows": [
+        {
+          "id": "npm:@sb/cli",
+          "name": "@sb/cli",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "npm:@sb/core",
+          "name": "@sb/core",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "npm:potchain-api",
+          "name": "potchain-api",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:ckeditor",
+          "name": "ckeditor",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:code_climate_badges",
+          "name": "code_climate_badges",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:decidim-blog_author_petition",
+          "name": "decidim-blog_author_petition",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:decidim-decidim_awesome",
+          "name": "decidim-decidim_awesome",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:decidim-initiative_status",
+          "name": "decidim-initiative_status",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:decidim-term_customizer",
+          "name": "decidim-term_customizer",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:decidim-transparent_trash",
+          "name": "decidim-transparent_trash",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:devise",
+          "name": "devise",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:foundation_rails_helper",
+          "name": "foundation_rails_helper",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:fragments.js",
+          "name": "fragments.js",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:mercury-rails",
+          "name": "mercury-rails",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:mongoid",
+          "name": "mongoid",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:quik_cv_models",
+          "name": "quik_cv_models",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:rack-mini-profiler",
+          "name": "rack-mini-profiler",
+          "predPositive": false,
+          "predState": "non_registry"
+        },
+        {
+          "id": "ruby:railsyard-markdown-content",
+          "name": "railsyard-markdown-content",
+          "predPositive": false,
+          "predState": "non_registry"
+        }
+      ]
+    },
+    "registryOnly": {
+      "n": 126,
+      "positives": 11,
+      "negatives": 115,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "tn": 115,
+      "precision": 1,
+      "precisionCI": [
+        0.7411670330319684,
+        1
+      ],
+      "recall": 1,
+      "recallCI": [
+        0.7411670330319684,
+        1
+      ],
+      "f1": 1,
+      "f1CI_bootstrap": [
+        1,
+        1
+      ],
+      "specificity": 1,
+      "specificityCI": [
+        0.9676757685506868,
+        0.9999999999999999
+      ],
+      "fpr": 0,
+      "fprCI": [
+        0,
+        0.03232423144931307
+      ],
+      "fnr": 0,
+      "fnrCI": [
+        0,
+        0.2588329669680317
+      ],
+      "accuracy": 1,
+      "accuracyCI": [
+        0.9704142355178014,
+        0.9999999999999998
+      ]
+    },
+    "surveyFindings": {
+      "total": 20,
+      "registryAbsentPositives": 11,
+      "tp": 11,
+      "fn": 0,
+      "nonRegistryFlagged": []
+    },
+    "positives": [
+      {
+        "id": "npm:@fortawesome/pro-light-svg-icons",
+        "name": "@fortawesome/pro-light-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "npm:@fortawesome/pro-regular-svg-icons",
+        "name": "@fortawesome/pro-regular-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "npm:@fortawesome/pro-solid-svg-icons",
+        "name": "@fortawesome/pro-solid-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "pypi:executin",
+        "name": "executin",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "pypi:pickle",
+        "name": "pickle",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "pypi:python",
+        "name": "python",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "pypi:umap",
+        "name": "umap",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:omniauth-france_connect",
+        "name": "omniauth-france_connect",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:private",
+        "name": "private",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:rails-assets-jquery-debounce",
+        "name": "rails-assets-jquery-debounce",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:rails-assets-jquery2",
+        "name": "rails-assets-jquery2",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      }
+    ]
+  },
+  "confused": {
+    "overall": {
+      "n": 144,
+      "positives": 11,
+      "negatives": 133,
+      "tp": 7,
+      "fp": 3,
+      "fn": 4,
+      "tn": 130,
+      "precision": 0.7,
+      "precisionCI": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "recall": 0.6363636363636364,
+      "recallCI": [
+        0.35380117450784887,
+        0.8483352890463243
+      ],
+      "f1": 0.6666666666666666,
+      "f1CI_bootstrap": [
+        0.37499999999999994,
+        0.8695652173913044
+      ],
+      "specificity": 0.9774436090225563,
+      "specificityCI": [
+        0.9357817301552714,
+        0.9922995771801787
+      ],
+      "fpr": 0.022556390977443608,
+      "fprCI": [
+        0.007700422819821185,
+        0.06421826984472845
+      ],
+      "fnr": 0.36363636363636365,
+      "fnrCI": [
+        0.15166471095367573,
+        0.6461988254921511
+      ],
+      "accuracy": 0.9513888888888888,
+      "accuracyCI": [
+        0.9030643158343583,
+        0.9762560117448444
+      ]
+    },
+    "perEco": {
+      "npm": {
+        "n": 48,
+        "positives": 3,
+        "negatives": 45,
+        "tp": 3,
+        "fp": 2,
+        "fn": 0,
+        "tn": 43,
+        "precision": 0.6,
+        "precisionCI": [
+          0.2307242812760128,
+          0.882379225767352
+        ],
+        "recall": 1,
+        "recallCI": [
+          0.4385029682449546,
+          1
+        ],
+        "f1": 0.7499999999999999,
+        "f1CI_bootstrap": [
+          0,
+          1
+        ],
+        "specificity": 0.9555555555555556,
+        "specificityCI": [
+          0.8517248923056439,
+          0.9877258732932802
+        ],
+        "fpr": 0.044444444444444446,
+        "fprCI": [
+          0.012274126706719846,
+          0.14827510769435623
+        ],
+        "fnr": 0,
+        "fnrCI": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "accuracy": 0.9583333333333334,
+        "accuracyCI": [
+          0.8602434412954456,
+          0.9884981065106133
+        ]
+      },
+      "pypi": {
+        "n": 48,
+        "positives": 4,
+        "negatives": 44,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "tn": 44,
+        "precision": 0,
+        "precisionCI": [
+          0,
+          0
+        ],
+        "recall": 0,
+        "recallCI": [
+          0,
+          0.4898908364545973
+        ],
+        "f1": 0,
+        "f1CI_bootstrap": [
+          0,
+          0
+        ],
+        "specificity": 1,
+        "specificityCI": [
+          0.9197043962415192,
+          1
+        ],
+        "fpr": 0,
+        "fprCI": [
+          0,
+          0.08029560375848066
+        ],
+        "fnr": 1,
+        "fnrCI": [
+          0.5101091635454027,
+          1
+        ],
+        "accuracy": 0.9166666666666666,
+        "accuracyCI": [
+          0.8044669820963272,
+          0.9671162431819081
+        ]
+      },
+      "ruby": {
+        "n": 48,
+        "positives": 4,
+        "negatives": 44,
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "tn": 43,
+        "precision": 0.8,
+        "precisionCI": [
+          0.37553462976252533,
+          0.9637758913675698
+        ],
+        "recall": 1,
+        "recallCI": [
+          0.5101091635454027,
+          1
+        ],
+        "f1": 0.888888888888889,
+        "f1CI_bootstrap": [
+          0.5,
+          1
+        ],
+        "specificity": 0.9772727272727273,
+        "specificityCI": [
+          0.8819229030178671,
+          0.9959767479399467
+        ],
+        "fpr": 0.022727272727272728,
+        "fprCI": [
+          0.004023252060053224,
+          0.11807709698213287
+        ],
+        "fnr": 0,
+        "fnrCI": [
+          0,
+          0.4898908364545973
+        ],
+        "accuracy": 0.9791666666666666,
+        "accuracyCI": [
+          0.8910078200474814,
+          0.9963128890224893
+        ]
+      }
+    },
+    "nonRegistry": {
+      "total": 18,
+      "flagged": 2,
+      "rows": [
+        {
+          "id": "npm:@sb/cli",
+          "name": "@sb/cli",
+          "predPositive": true,
+          "predState": "registry_absent"
+        },
+        {
+          "id": "npm:@sb/core",
+          "name": "@sb/core",
+          "predPositive": true,
+          "predState": "registry_absent"
+        },
+        {
+          "id": "npm:potchain-api",
+          "name": "potchain-api",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:ckeditor",
+          "name": "ckeditor",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:code_climate_badges",
+          "name": "code_climate_badges",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:decidim-blog_author_petition",
+          "name": "decidim-blog_author_petition",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:decidim-decidim_awesome",
+          "name": "decidim-decidim_awesome",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:decidim-initiative_status",
+          "name": "decidim-initiative_status",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:decidim-term_customizer",
+          "name": "decidim-term_customizer",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:decidim-transparent_trash",
+          "name": "decidim-transparent_trash",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:devise",
+          "name": "devise",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:foundation_rails_helper",
+          "name": "foundation_rails_helper",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:fragments.js",
+          "name": "fragments.js",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:mercury-rails",
+          "name": "mercury-rails",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:mongoid",
+          "name": "mongoid",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:quik_cv_models",
+          "name": "quik_cv_models",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:rack-mini-profiler",
+          "name": "rack-mini-profiler",
+          "predPositive": false,
+          "predState": "not_flagged"
+        },
+        {
+          "id": "ruby:railsyard-markdown-content",
+          "name": "railsyard-markdown-content",
+          "predPositive": false,
+          "predState": "not_flagged"
+        }
+      ]
+    },
+    "registryOnly": {
+      "n": 126,
+      "positives": 11,
+      "negatives": 115,
+      "tp": 7,
+      "fp": 1,
+      "fn": 4,
+      "tn": 114,
+      "precision": 0.875,
+      "precisionCI": [
+        0.5291118177871464,
+        0.9775825085499433
+      ],
+      "recall": 0.6363636363636364,
+      "recallCI": [
+        0.35380117450784887,
+        0.8483352890463243
+      ],
+      "f1": 0.7368421052631579,
+      "f1CI_bootstrap": [
+        0.4444444444444444,
+        0.923076923076923
+      ],
+      "specificity": 0.991304347826087,
+      "specificityCI": [
+        0.9523832736556862,
+        0.9984633510941191
+      ],
+      "fpr": 0.008695652173913044,
+      "fprCI": [
+        0.0015366489058808025,
+        0.047616726344313784
+      ],
+      "fnr": 0.36363636363636365,
+      "fnrCI": [
+        0.15166471095367573,
+        0.6461988254921511
+      ],
+      "accuracy": 0.9603174603174603,
+      "accuracyCI": [
+        0.9104643457790981,
+        0.9829328869198303
+      ]
+    },
+    "surveyFindings": {
+      "total": 20,
+      "registryAbsentPositives": 11,
+      "tp": 7,
+      "fn": 4,
+      "nonRegistryFlagged": [
+        "npm:@sb/cli",
+        "npm:@sb/core"
+      ]
+    },
+    "positives": [
+      {
+        "id": "npm:@fortawesome/pro-light-svg-icons",
+        "name": "@fortawesome/pro-light-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "npm:@fortawesome/pro-regular-svg-icons",
+        "name": "@fortawesome/pro-regular-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "npm:@fortawesome/pro-solid-svg-icons",
+        "name": "@fortawesome/pro-solid-svg-icons",
+        "eco": "npm",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "pypi:executin",
+        "name": "executin",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": false,
+        "predState": "not_flagged"
+      },
+      {
+        "id": "pypi:pickle",
+        "name": "pickle",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": false,
+        "predState": "not_flagged"
+      },
+      {
+        "id": "pypi:python",
+        "name": "python",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": false,
+        "predState": "not_flagged"
+      },
+      {
+        "id": "pypi:umap",
+        "name": "umap",
+        "eco": "pypi",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": false,
+        "predState": "not_flagged"
+      },
+      {
+        "id": "ruby:omniauth-france_connect",
+        "name": "omniauth-france_connect",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:private",
+        "name": "private",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:rails-assets-jquery-debounce",
+        "name": "rails-assets-jquery-debounce",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      },
+      {
+        "id": "ruby:rails-assets-jquery2",
+        "name": "rails-assets-jquery2",
+        "eco": "ruby",
+        "finding": true,
+        "stratum": "finding_registry",
+        "predPositive": true,
+        "predState": "registry_absent"
+      }
+    ]
+  },
+  "runs": {
+    "paco": [
+      {
+        "eco": "npm",
+        "wallMs": 7264,
+        "fetchRequests": 48,
+        "fetchStatuses": {
+          "200": 45,
+          "404": 3
+        },
+        "counts": {
+          "manifests": 1,
+          "declarations": 48,
+          "lookups": 45,
+          "scanned": 45,
+          "published": 42,
+          "absent": 3,
+          "removed": 0,
+          "inconclusive": 0,
+          "nonRegistry": 3,
+          "parseErrors": 0
+        },
+        "improved": null
+      },
+      {
+        "eco": "pypi",
+        "wallMs": 3844,
+        "fetchRequests": 48,
+        "fetchStatuses": {
+          "200": 44,
+          "404": 4
+        },
+        "counts": {
+          "manifests": 1,
+          "declarations": 48,
+          "lookups": 48,
+          "scanned": 48,
+          "published": 44,
+          "absent": 4,
+          "removed": 0,
+          "inconclusive": 0,
+          "nonRegistry": 0,
+          "parseErrors": 0
+        },
+        "improved": null
+      },
+      {
+        "eco": "ruby",
+        "wallMs": 13870,
+        "fetchRequests": 34,
+        "fetchStatuses": {
+          "200": 30,
+          "404": 4
+        },
+        "counts": {
+          "manifests": 1,
+          "declarations": 48,
+          "lookups": 33,
+          "scanned": 33,
+          "published": 28,
+          "absent": 4,
+          "removed": 1,
+          "inconclusive": 0,
+          "nonRegistry": 15,
+          "parseErrors": 0
+        },
+        "improved": null
+      }
+    ],
+    "confused": [
+      {
+        "eco": "npm",
+        "args": [
+          "-l",
+          "npm",
+          "-v",
+          "/mnt/e/B.tech-Cyber-Parul-notes/Minor project report/Research Paper/Test/PACO-Package-Confuser/tests/corpus/npm/package.json"
+        ],
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "wallMs": 17818,
+        "flags": [
+          "@fortawesome/pro-regular-svg-icons",
+          "@fortawesome/pro-solid-svg-icons",
+          "@fortawesome/pro-light-svg-icons",
+          "@sb/cli",
+          "@sb/core"
+        ],
+        "checkingCount": 47,
+        "stdoutBytes": 3290,
+        "transientWarnings": 0,
+        "transientLines": [],
+        "outputFile": "tests/results/confused_runs/npm.txt",
+        "attempts": [
+          {
+            "attempt": 1,
+            "wallMs": 17818,
+            "flags": [
+              "@fortawesome/pro-regular-svg-icons",
+              "@fortawesome/pro-solid-svg-icons",
+              "@fortawesome/pro-light-svg-icons",
+              "@sb/cli",
+              "@sb/core"
+            ],
+            "exitCode": 1,
+            "transientWarnings": 0,
+            "transientLines": []
+          }
+        ],
+        "transientClean": true
+      },
+      {
+        "eco": "pypi",
+        "args": [
+          "-l",
+          "pip",
+          "-v",
+          "/mnt/e/B.tech-Cyber-Parul-notes/Minor project report/Research Paper/Test/PACO-Package-Confuser/tests/corpus/python/requirements.txt"
+        ],
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "wallMs": 7484,
+        "flags": [],
+        "checkingCount": 48,
+        "stdoutBytes": 2818,
+        "transientWarnings": 0,
+        "transientLines": [],
+        "outputFile": "tests/results/confused_runs/pip.txt",
+        "attempts": [
+          {
+            "attempt": 1,
+            "wallMs": 7484,
+            "flags": [],
+            "exitCode": 0,
+            "transientWarnings": 0,
+            "transientLines": []
+          }
+        ],
+        "transientClean": true
+      },
+      {
+        "eco": "ruby",
+        "args": [
+          "-l",
+          "rubygems",
+          "-v",
+          "/mnt/e/B.tech-Cyber-Parul-notes/Minor project report/Research Paper/Test/PACO-Package-Confuser/tests/corpus/ruby/Gemfile.lock"
+        ],
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "wallMs": 5985,
+        "flags": [
+          "omniauth-france_connect",
+          "private",
+          "rails-assets-jquery-debounce",
+          "rails-assets-jquery-ujs",
+          "rails-assets-jquery2"
+        ],
+        "checkingCount": 33,
+        "stdoutBytes": 2641,
+        "transientWarnings": 0,
+        "transientLines": [],
+        "outputFile": "tests/results/confused_runs/rubygems.txt",
+        "attempts": [
+          {
+            "attempt": 1,
+            "wallMs": 5985,
+            "flags": [
+              "omniauth-france_connect",
+              "private",
+              "rails-assets-jquery-debounce",
+              "rails-assets-jquery-ujs",
+              "rails-assets-jquery2"
+            ],
+            "exitCode": 1,
+            "transientWarnings": 0,
+            "transientLines": []
+          }
+        ],
+        "transientClean": true
+      }
+    ]
+  },
+  "confusedUnmatched": []
+}

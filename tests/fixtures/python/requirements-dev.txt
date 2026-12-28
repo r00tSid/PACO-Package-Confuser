@@ -1,0 +1,4 @@
+pytest[testing]>=8.0
+pytest-cov>=4.1
+mypy==1.10.0
+pre-commit

@@ -1,0 +1,53 @@
+Checking: https://registry.npmjs.org/@babel/runtime/ : 200 OK
+Checking: https://registry.npmjs.org/@fortawesome/pro-regular-svg-icons/ : 404 Not Found
+Checking: https://registry.npmjs.org/@storybook/addon-actions/ : 200 OK
+Checking: https://registry.npmjs.org/@types/dotenv/ : 200 OK
+Checking: https://registry.npmjs.org/@types/storybook__addons/ : 200 OK
+Checking: https://registry.npmjs.org/apollo-link-error/ : 200 OK
+Checking: https://registry.npmjs.org/@emotion/core/ : 200 OK
+Checking: https://registry.npmjs.org/@types/case-sensitive-paths-webpack-plugin/ : 200 OK
+Checking: https://registry.npmjs.org/apollo/ : 200 OK
+Checking: https://registry.npmjs.org/eslint-import-resolver-typescript/ : 200 OK
+Checking: https://registry.npmjs.org/@fortawesome/pro-solid-svg-icons/ : 404 Not Found
+Checking: https://registry.npmjs.org/@storybook/addon-storysource/ : 200 OK
+Checking: https://registry.npmjs.org/@types/node-sass/ : 200 OK
+Checking: https://registry.npmjs.org/grunt-css/ : 200 OK
+Checking: https://registry.npmjs.org/ts-node/ : 200 OK
+Checking: https://registry.npmjs.org/tailwindcss-animate/ : 200 OK
+Checking: https://registry.npmjs.org/@fortawesome/pro-light-svg-icons/ : 404 Not Found
+Checking: https://registry.npmjs.org/babel-jest/ : 200 OK
+Checking: https://registry.npmjs.org/grunt/ : 200 OK
+Checking: https://registry.npmjs.org/moment-timezone/ : 200 OK
+Checking: https://registry.npmjs.org/react-helmet-async/ : 200 OK
+Checking: https://registry.npmjs.org/sass-extract-loader/ : 200 OK
+Checking: https://registry.npmjs.org/@babel/core/ : 200 OK
+Checking: https://registry.npmjs.org/@fortawesome/fontawesome-svg-core/ : 200 OK
+Checking: https://registry.npmjs.org/@nx/plugin/ : 200 OK
+Checking: https://registry.npmjs.org/@nx/react/ : 200 OK
+Checking: https://registry.npmjs.org/@storybook/addons/ : 200 OK
+Checking: https://registry.npmjs.org/babel-plugin-import/ : 200 OK
+Checking: https://registry.npmjs.org/@sb/cli/ : 404 Not Found
+Checking: https://registry.npmjs.org/@sb/core/ : 404 Not Found
+Checking: https://registry.npmjs.org/@storybook/addon-links/ : 200 OK
+Checking: https://registry.npmjs.org/dotenv/ : 200 OK
+Checking: https://registry.npmjs.org/raf/ : 200 OK
+Checking: https://registry.npmjs.org/react-helmet/ : 200 OK
+Checking: https://registry.npmjs.org/vite/ : 200 OK
+Checking: https://registry.npmjs.org/@types/pluralize/ : 200 OK
+Checking: https://registry.npmjs.org/eslint-plugin-jsx-a11y/ : 200 OK
+Checking: https://registry.npmjs.org/grunt-contrib-uglify/ : 200 OK
+Checking: https://registry.npmjs.org/history/ : 200 OK
+Checking: https://registry.npmjs.org/sass-extract-js/ : 200 OK
+Checking: https://registry.npmjs.org/react-redux/ : 200 OK
+Checking: https://registry.npmjs.org/@aws-sdk/client-ecr/ : 200 OK
+Checking: https://registry.npmjs.org/@storybook/react/ : 200 OK
+Checking: https://registry.npmjs.org/@types/babel__core/ : 200 OK
+Checking: https://registry.npmjs.org/apollo-link-ws/ : 200 OK
+Checking: https://registry.npmjs.org/bignumber.js/ : 200 OK
+Checking: https://registry.npmjs.org/fs-extra/ : 200 OK
+Issues found, the following packages are not available in public package repositories:
+ [!] @fortawesome/pro-regular-svg-icons
+ [!] @fortawesome/pro-solid-svg-icons
+ [!] @fortawesome/pro-light-svg-icons
+ [!] @sb/cli
+ [!] @sb/core

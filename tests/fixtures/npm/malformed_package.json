@@ -1,0 +1,5 @@
+{
+  "name": "fixture-malformed",
+  "dependencies": {
+    "express": "^4.18.2",
+    "broken": "^1.0.0"

@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "fixture-poetry"
+version = "0.1.0"
+description = "Poetry dependency tables"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+httpx = "^0.27"
+private-git = { git = "https://github.com/org/private-git.git" }
+local-poetry = { path = "../local-poetry" }
+
+[tool.poetry.group.test.dependencies]
+factory-boy = "^3.3"
